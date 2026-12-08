@@ -1,0 +1,2899 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Maison Aldridge Women's Collection — refined tailoring, cashmere, silk and timeless pieces since 1924.">
+
+    <title>Women | Maison Aldridge</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+
+<style>
+
+/* =========================================================
+   MAISON ALDRIDGE — WOMEN
+   EDITORIAL OLD MONEY DESIGN
+========================================================= */
+
+:root {
+
+    --ink: #18202d;
+    --ink-soft: #263043;
+
+    --green: #1b3025;
+    --green-dark: #112019;
+    --green-light: #314d3c;
+
+    --cream: #f5f0e5;
+    --ivory: #fbf9f3;
+    --paper: #e9e2d3;
+
+    --gold: #aa8b51;
+    --gold-light: #c6aa72;
+    --gold-dark: #806638;
+
+    --grey: #696b70;
+    --line: #d7cfbd;
+
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --body-serif: "EB Garamond", Georgia, serif;
+    --sans: Jost, Arial, sans-serif;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background: var(--cream);
+
+    color: var(--ink);
+
+    font-family: var(--body-serif);
+
+    font-size: 18px;
+
+    line-height: 1.65;
+
+}
+
+
+img {
+    max-width: 100%;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+button,
+input {
+    font: inherit;
+}
+
+
+.w {
+
+    width: min(1200px, calc(100% - 50px));
+
+    margin: auto;
+
+}
+
+
+/* =========================================================
+   TOP STRIP
+========================================================= */
+
+.top-strip {
+
+    background: var(--green-dark);
+
+    color: #ddd7c9;
+
+    text-align: center;
+
+    padding: 8px;
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .28em;
+
+    text-transform: uppercase;
+
+    border-bottom: 1px solid var(--gold-dark);
+
+}
+
+
+.top-strip span {
+    color: var(--gold-light);
+}
+
+
+/* =========================================================
+   UTILITY NAV
+========================================================= */
+
+.utility {
+
+    background: var(--ink);
+
+    color: #d8d5cb;
+
+    border-bottom: 1px solid #394254;
+
+}
+
+
+.utility-inner {
+
+    min-height: 42px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.utility-left {
+
+    display: flex;
+
+    gap: 28px;
+
+}
+
+
+.utility a {
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .1em;
+
+    text-transform: uppercase;
+
+    transition: .25s;
+
+}
+
+
+.utility a:hover {
+    color: var(--gold-light);
+}
+
+
+.search {
+
+    background: transparent;
+
+    border: 0;
+
+    border-bottom: 1px solid #667080;
+
+    padding: 5px 3px;
+
+    color: white;
+
+    width: 170px;
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+}
+
+
+.search:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+
+.search::placeholder {
+    color: #999fa9;
+}
+
+
+/* =========================================================
+   MAIN NAV
+========================================================= */
+
+.main-nav {
+
+    background: var(--ivory);
+
+    border-bottom: 1px solid var(--line);
+
+}
+
+
+.nav-inner {
+
+    min-height: 66px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 42px;
+
+}
+
+
+.nav-link {
+
+    position: relative;
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .18em;
+
+    text-transform: uppercase;
+
+    color: var(--green);
+
+    padding: 7px 0;
+
+}
+
+
+.nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 0;
+
+    width: 0;
+
+    height: 1px;
+
+    background: var(--gold);
+
+    transition: .3s;
+
+}
+
+
+.nav-link:hover::after,
+.nav-link.active::after {
+
+    width: 100%;
+
+}
+
+
+.nav-link.active {
+    color: var(--gold-dark);
+}
+
+
+/* =========================================================
+   SHOP DROPDOWN
+========================================================= */
+
+.shop {
+
+    position: relative;
+
+}
+
+
+.shop-menu {
+
+    position: absolute;
+
+    top: calc(100% + 20px);
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 230px;
+
+    background: var(--ivory);
+
+    border: 1px solid var(--gold);
+
+    padding: 10px 0;
+
+    box-shadow: 0 18px 35px rgba(0,0,0,.16);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .25s;
+
+    z-index: 50;
+
+}
+
+
+.shop:hover .shop-menu {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+.shop-menu a {
+
+    display: block;
+
+    padding: 12px 20px;
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .14em;
+
+    text-transform: uppercase;
+
+}
+
+
+.shop-menu a:hover {
+
+    background: var(--green);
+
+    color: var(--cream);
+
+}
+
+
+/* =========================================================
+   BRAND HEADER
+========================================================= */
+
+.brand {
+
+    background: var(--ivory);
+
+    text-align: center;
+
+    padding: 35px 20px 30px;
+
+}
+
+
+.monogram {
+
+    width: 50px;
+
+    height: 50px;
+
+    margin: auto auto 15px;
+
+    border: 1px solid var(--gold);
+
+    outline: 1px solid var(--gold);
+
+    outline-offset: 4px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--gold-dark);
+
+    font-family: var(--serif);
+
+    font-style: italic;
+
+    font-size: 22px;
+
+}
+
+
+.brand h1 {
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 38px;
+
+    font-weight: 500;
+
+    letter-spacing: .28em;
+
+}
+
+
+.brand p {
+
+    margin-top: 2px;
+
+    color: var(--grey);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .38em;
+
+}
+
+
+/* =========================================================
+   EDITORIAL HERO
+========================================================= */
+
+.hero {
+
+    min-height: 700px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: var(--green-dark);
+
+}
+
+
+.hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+}
+
+
+.hero-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17,32,25,.85) 0%,
+            rgba(17,32,25,.58) 35%,
+            rgba(17,32,25,.08) 75%
+        );
+
+}
+
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 700px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+.hero-copy {
+
+    max-width: 620px;
+
+    color: var(--cream);
+
+}
+
+
+.hero-kicker {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .32em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-copy h2 {
+
+    font-family: var(--serif);
+
+    font-size: clamp(4rem, 8vw, 7.8rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: .82;
+
+    margin-bottom: 35px;
+
+}
+
+
+.hero-copy h2 span {
+
+    display: block;
+
+    font-style: normal;
+
+    font-size: .55em;
+
+    letter-spacing: .04em;
+
+    margin-top: 15px;
+
+}
+
+
+.hero-copy p {
+
+    max-width: 450px;
+
+    color: #ddd8cb;
+
+    font-size: 19px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.hero-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+}
+
+
+.btn {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border: 1px solid var(--gold);
+
+    background: var(--gold);
+
+    color: var(--ink);
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .17em;
+
+    text-transform: uppercase;
+
+    transition: .3s;
+
+}
+
+
+.btn:hover {
+
+    background: var(--gold-light);
+
+    border-color: var(--gold-light);
+
+}
+
+
+.btn-outline {
+
+    background: transparent;
+
+    color: var(--cream);
+
+}
+
+
+.btn-outline:hover {
+
+    background: var(--cream);
+
+    color: var(--green);
+
+}
+
+
+/* =========================================================
+   EDITORIAL INTRO
+========================================================= */
+
+.editorial-intro {
+
+    padding: 100px 0 80px;
+
+    text-align: center;
+
+    background: var(--cream);
+
+}
+
+
+.editorial-intro .eyebrow {
+
+    color: var(--gold-dark);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .3em;
+
+    text-transform: uppercase;
+
+}
+
+
+.editorial-intro h2 {
+
+    max-width: 850px;
+
+    margin: 15px auto;
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: clamp(3rem, 5vw, 5rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: 1;
+
+}
+
+
+.editorial-intro p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: var(--grey);
+
+}
+
+
+/* =========================================================
+   CATEGORY BAR
+========================================================= */
+
+.category-bar {
+
+    border-top: 1px solid var(--line);
+
+    border-bottom: 1px solid var(--line);
+
+    background: var(--ivory);
+
+}
+
+
+.category-inner {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+}
+
+
+.category-inner a {
+
+    padding: 18px 24px;
+
+    color: var(--green);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .18em;
+
+    text-transform: uppercase;
+
+    border-right: 1px solid var(--line);
+
+    transition: .25s;
+
+}
+
+
+.category-inner a:first-child {
+    border-left: 1px solid var(--line);
+}
+
+
+.category-inner a:hover {
+
+    background: var(--green);
+
+    color: var(--cream);
+
+}
+
+
+/* =========================================================
+   FEATURED PIECE
+========================================================= */
+
+.featured {
+
+    padding: 110px 0;
+
+    background: var(--ivory);
+
+}
+
+
+.featured-grid {
+
+    display: grid;
+
+    grid-template-columns: 1.25fr .75fr;
+
+    min-height: 650px;
+
+}
+
+
+.featured-image {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+.featured-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 650px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .8s ease;
+
+}
+
+
+.featured-image:hover img {
+    transform: scale(1.025);
+}
+
+
+.featured-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 15px;
+
+    border: 1px solid rgba(255,255,255,.55);
+
+    pointer-events: none;
+
+}
+
+
+.featured-copy {
+
+    background: var(--green);
+
+    color: var(--cream);
+
+    padding: 70px 55px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+.featured-copy small {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .28em;
+
+    text-transform: uppercase;
+
+}
+
+
+.featured-copy h2 {
+
+    margin: 18px 0;
+
+    font-family: var(--serif);
+
+    font-size: 54px;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: .95;
+
+}
+
+
+.featured-copy .price {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 11px;
+
+    letter-spacing: .1em;
+
+    margin-bottom: 25px;
+
+}
+
+
+.featured-copy p {
+
+    color: #d5d0c3;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* =========================================================
+   COLLECTION HEADING
+========================================================= */
+
+.collection-heading {
+
+    padding: 95px 0 45px;
+
+    text-align: center;
+
+}
+
+
+.collection-heading small {
+
+    color: var(--gold-dark);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .3em;
+
+    text-transform: uppercase;
+
+}
+
+
+.collection-heading h2 {
+
+    margin-top: 12px;
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+}
+
+
+/* =========================================================
+   PRODUCT GRID
+========================================================= */
+
+.collection {
+
+    padding-bottom: 110px;
+
+}
+
+
+.products {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 55px 30px;
+
+}
+
+
+.product {
+
+    position: relative;
+
+}
+
+
+.product-image {
+
+    position: relative;
+
+    aspect-ratio: 3 / 4;
+
+    overflow: hidden;
+
+    background: #ded7c9;
+
+    margin-bottom: 17px;
+
+}
+
+
+.product-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .65s ease;
+
+}
+
+
+.product:hover .product-image img {
+
+    transform: scale(1.04);
+
+}
+
+
+.product-tag {
+
+    position: absolute;
+
+    top: 12px;
+
+    left: 12px;
+
+    z-index: 2;
+
+    background: var(--ivory);
+
+    color: var(--green);
+
+    padding: 6px 10px;
+
+    font-family: var(--sans);
+
+    font-size: 8px;
+
+    letter-spacing: .16em;
+
+    text-transform: uppercase;
+
+}
+
+
+.product-info {
+
+    border-bottom: 1px solid var(--line);
+
+    padding-bottom: 17px;
+
+}
+
+
+.product-info h3 {
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 27px;
+
+    font-weight: 500;
+
+}
+
+
+.product-info p {
+
+    color: var(--grey);
+
+    font-size: 16px;
+
+    font-style: italic;
+
+}
+
+
+.product-price {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: var(--gold-dark);
+
+    font-family: var(--sans);
+
+    font-size: 10px;
+
+    letter-spacing: .1em;
+
+}
+
+
+/* =========================================================
+   EDITORIAL SPLIT
+========================================================= */
+
+.story {
+
+    background: var(--paper);
+
+    padding: 110px 0;
+
+}
+
+
+.story-grid {
+
+    display: grid;
+
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 80px;
+
+    align-items: center;
+
+}
+
+
+.story-copy small {
+
+    color: var(--gold-dark);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .28em;
+
+    text-transform: uppercase;
+
+}
+
+
+.story-copy h2 {
+
+    margin: 15px 0 22px;
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: .95;
+
+}
+
+
+.story-copy p {
+
+    color: var(--grey);
+
+    margin-bottom: 20px;
+
+}
+
+
+.story-image {
+
+    position: relative;
+
+    height: 570px;
+
+}
+
+
+.story-image img {
+
+    width: 78%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin-left: auto;
+
+}
+
+
+.story-image::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -25px;
+
+    width: 70%;
+
+    height: 75%;
+
+    border: 1px solid var(--gold);
+
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.quote {
+
+    background: var(--green-dark);
+
+    color: var(--cream);
+
+    padding: 120px 25px;
+
+    text-align: center;
+
+}
+
+
+.quote-mark {
+
+    color: var(--gold);
+
+    font-family: var(--serif);
+
+    font-size: 70px;
+
+    line-height: .5;
+
+}
+
+
+.quote blockquote {
+
+    max-width: 900px;
+
+    margin: 30px auto;
+
+    font-family: var(--serif);
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+    font-style: italic;
+
+    font-weight: 400;
+
+    line-height: 1;
+
+}
+
+
+.quote cite {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .25em;
+
+    text-transform: uppercase;
+
+    font-style: normal;
+
+}
+
+
+/* =========================================================
+   WARDROBE SERVICES
+========================================================= */
+
+.services {
+
+    padding: 105px 0;
+
+    background: var(--ivory);
+
+}
+
+
+.services-heading {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+}
+
+
+.services-heading small {
+
+    color: var(--gold-dark);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .28em;
+
+    text-transform: uppercase;
+
+}
+
+
+.services-heading h2 {
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 50px;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    margin-top: 10px;
+
+}
+
+
+.services-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    border-top: 1px solid var(--line);
+
+    border-bottom: 1px solid var(--line);
+
+}
+
+
+.service {
+
+    padding: 40px 30px;
+
+    text-align: center;
+
+    border-right: 1px solid var(--line);
+
+}
+
+
+.service:last-child {
+    border-right: 0;
+}
+
+
+.service-number {
+
+    color: var(--gold);
+
+    font-family: var(--serif);
+
+    font-size: 25px;
+
+    font-style: italic;
+
+}
+
+
+.service h3 {
+
+    margin: 10px 0;
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 29px;
+
+}
+
+
+.service p {
+
+    color: var(--grey);
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================================
+   PRIVATE WARDROBE
+========================================================= */
+
+.private {
+
+    padding: 120px 0;
+
+    background:
+
+        linear-gradient(
+            rgba(17,32,25,.9),
+            rgba(17,32,25,.9)
+        ),
+
+        url("images/hero-women.png")
+        center / cover no-repeat;
+
+    color: var(--cream);
+
+    text-align: center;
+
+}
+
+
+.private small {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .3em;
+
+    text-transform: uppercase;
+
+}
+
+
+.private h2 {
+
+    max-width: 850px;
+
+    margin: 15px auto 20px;
+
+    font-family: var(--serif);
+
+    font-size: clamp(3rem, 6vw, 5.5rem);
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    line-height: .95;
+
+}
+
+
+.private p {
+
+    max-width: 620px;
+
+    margin: auto auto 30px;
+
+    color: #d6d1c5;
+
+}
+
+
+/* =========================================================
+   NEWSLETTER
+========================================================= */
+
+.newsletter {
+
+    padding: 80px 0;
+
+    background: var(--cream);
+
+    text-align: center;
+
+}
+
+
+.newsletter h2 {
+
+    color: var(--green);
+
+    font-family: var(--serif);
+
+    font-size: 44px;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+}
+
+
+.newsletter p {
+
+    max-width: 560px;
+
+    margin: 8px auto 25px;
+
+    color: var(--grey);
+
+}
+
+
+.newsletter form {
+
+    max-width: 500px;
+
+    margin: auto;
+
+    display: flex;
+
+}
+
+
+.newsletter input {
+
+    flex: 1;
+
+    padding: 13px;
+
+    background: var(--ivory);
+
+    border: 1px solid var(--line);
+
+    color: var(--ink);
+
+}
+
+
+.newsletter button {
+
+    padding: 13px 22px;
+
+    border: 1px solid var(--green);
+
+    background: var(--green);
+
+    color: var(--cream);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .16em;
+
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    background: var(--ink);
+
+    color: #c9c6bd;
+
+    border-top: 3px double var(--gold);
+
+    padding: 70px 0 30px;
+
+}
+
+
+.footer-grid {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+
+    gap: 50px;
+
+    padding-bottom: 45px;
+
+    border-bottom: 1px solid #3b4353;
+
+}
+
+
+.footer-brand {
+
+    color: var(--cream);
+
+    font-family: var(--serif);
+
+    font-size: 34px;
+
+    font-style: italic;
+
+    margin-bottom: 10px;
+
+}
+
+
+.footer-heading {
+
+    color: var(--gold-light);
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .2em;
+
+    text-transform: uppercase;
+
+    margin-bottom: 14px;
+
+}
+
+
+footer a {
+
+    font-size: 15px;
+
+    transition: .25s;
+
+}
+
+
+footer a:hover {
+
+    color: var(--gold-light);
+
+}
+
+
+.footer-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 25px;
+
+    color: #858b96;
+
+    font-family: var(--sans);
+
+    font-size: 9px;
+
+    letter-spacing: .08em;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .nav-inner {
+        gap: 20px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image img {
+        min-height: 550px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .story-image {
+        order: -1;
+    }
+
+    .products {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .service:last-child {
+        border-bottom: 0;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .w {
+        width: min(100% - 30px, 1200px);
+    }
+
+    .utility-inner {
+        flex-direction: column;
+        gap: 8px;
+        padding: 9px 0;
+    }
+
+    .utility-left {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-inner {
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 15px 10px;
+        white-space: nowrap;
+    }
+
+    .brand h1 {
+        font-size: 27px;
+        letter-spacing: .18em;
+    }
+
+    .brand p {
+        font-size: 7px;
+        letter-spacing: .25em;
+    }
+
+    .hero,
+    .hero-content {
+        min-height: 600px;
+    }
+
+    .hero-copy h2 {
+        font-size: 4.5rem;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(17,32,25,.9),
+                rgba(17,32,25,.35)
+            );
+    }
+
+    .editorial-intro {
+        padding: 70px 0;
+    }
+
+    .category-inner a {
+        flex: 1 1 33%;
+        text-align: center;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .featured {
+        padding: 60px 0;
+    }
+
+    .featured-image img {
+        min-height: 450px;
+    }
+
+    .featured-copy {
+        padding: 55px 30px;
+    }
+
+    .featured-copy h2 {
+        font-size: 45px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .collection-heading {
+        padding-top: 70px;
+    }
+
+    .collection-heading h2 {
+        font-size: 45px;
+    }
+
+    .story {
+        padding: 70px 0;
+    }
+
+    .story-copy h2 {
+        font-size: 45px;
+    }
+
+    .story-image {
+        height: 430px;
+    }
+
+    .quote {
+        padding: 80px 20px;
+    }
+
+    .private {
+        padding: 85px 20px;
+    }
+
+    .newsletter form {
+        display: block;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     TOP STRIP
+===================================================== -->
+
+<div class="top-strip">
+
+    <span>Maison Aldridge</span>
+
+    &nbsp; · &nbsp;
+
+    The Women's Collection · Edinburgh · Since 1924
+
+</div>
+
+
+<!-- =====================================================
+     UTILITY NAV
+===================================================== -->
+
+<div class="utility">
+
+    <div class="w utility-inner">
+
+        <div class="utility-left">
+
+            <a href="contact.html">
+                Book a fitting
+            </a>
+
+            <a href="contact.html">
+                Repairs
+            </a>
+
+            <a href="product.html">
+                Delivery & returns
+            </a>
+
+        </div>
+
+
+        <input
+            class="search"
+            type="search"
+            placeholder="Search the Maison"
+            aria-label="Search the Maison">
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN NAV
+===================================================== -->
+
+<nav class="main-nav">
+
+    <div class="w nav-inner">
+
+        <a class="nav-link" href="index.html">
+            Home
+        </a>
+
+        <a class="nav-link" href="men.html">
+            Men
+        </a>
+
+        <a class="nav-link active" href="women.html">
+            Women
+        </a>
+
+        <a class="nav-link" href="new-arrivals.html">
+            New Arrivals
+        </a>
+
+
+        <div class="shop">
+
+            <a class="nav-link" href="#">
+                Shop ▾
+            </a>
+
+            <div class="shop-menu">
+
+                <a href="men.html">
+                    Men's Collection
+                </a>
+
+                <a href="women.html">
+                    Women's Collection
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <a class="nav-link" href="heritage.html">
+            Heritage
+        </a>
+
+        <a class="nav-link" href="journal.html">
+            Journal
+        </a>
+
+        <a class="nav-link" href="contact.html">
+            Contact
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     BRAND
+===================================================== -->
+
+<header class="brand">
+
+    <a href="index.html">
+
+        <div class="monogram">
+            MA
+        </div>
+
+        <h1>
+            MAISON ALDRIDGE
+        </h1>
+
+        <p>
+            TAILORS IN EDINBURGH · ESTABLISHED 1924
+        </p>
+
+    </a>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+    <div class="hero-image">
+
+        <img
+            src="images/hero-women.png"
+            alt="Maison Aldridge Women's Collection">
+
+    </div>
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="w hero-content">
+
+        <div class="hero-copy">
+
+            <div class="hero-kicker">
+                Autumn / Winter · Women's Collection
+            </div>
+
+            <h2>
+
+                The art
+
+                <span>
+                    of being well dressed.
+                </span>
+
+            </h2>
+
+            <p>
+
+                Quiet tailoring, soft wool, silk and
+                cashmere — considered pieces for a
+                wardrobe that does not need to shout.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#collection"
+                    class="btn">
+
+                    Explore Women
+
+                </a>
+
+                <a
+                    href="new-arrivals.html"
+                    class="btn btn-outline">
+
+                    New Arrivals
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="editorial-intro">
+
+    <div class="w">
+
+        <div class="eyebrow">
+            The Aldridge Woman
+        </div>
+
+        <h2>
+            A wardrobe built slowly,
+            and worn beautifully.
+        </h2>
+
+        <p>
+
+            We believe a woman's wardrobe should not
+            chase every season. It should collect character.
+            A beautiful coat. A perfectly cut trouser.
+            A cardigan that becomes familiar.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CATEGORY BAR
+===================================================== -->
+
+<div class="category-bar">
+
+    <div class="category-inner">
+
+        <a href="#collection">
+            New In
+        </a>
+
+        <a href="#collection">
+            Tailoring
+        </a>
+
+        <a href="#collection">
+            Coats
+        </a>
+
+        <a href="#collection">
+            Knitwear
+        </a>
+
+        <a href="#collection">
+            Silk
+        </a>
+
+        <a href="#collection">
+            Evening
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     FEATURED PIECE
+===================================================== -->
+
+<section class="featured">
+
+    <div class="w">
+
+        <div class="featured-grid">
+
+
+            <a
+                href="product2.html"
+                class="featured-image">
+
+                <img
+                    src="images/eleanor wrap coat.jpg"
+                    alt="Eleanor Wrap Coat">
+
+            </a>
+
+
+            <div class="featured-copy">
+
+                <small>
+                    The House Favourite
+                </small>
+
+                <h2>
+                    Eleanor
+                    Wrap Coat
+                </h2>
+
+                <div class="price">
+                    DOUBLE-FACED WOOL · $780
+                </div>
+
+                <p>
+
+                    Cut with a generous wrap silhouette
+                    and finished in warm camel wool,
+                    Eleanor is designed to become the
+                    coat you reach for year after year.
+
+                </p>
+
+                <div>
+
+                    <a
+                        href="product2.html"
+                        class="btn">
+
+                        View the piece
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     COLLECTION HEADING
+===================================================== -->
+
+<section
+    class="collection-heading"
+    id="collection">
+
+    <div class="w">
+
+        <small>
+            The Collection
+        </small>
+
+        <h2>
+            Considered pieces.
+        </h2>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section class="collection">
+
+    <div class="w">
+
+        <div class="products">
+
+
+            <!-- 1 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <span class="product-tag">
+                        Maison Classic
+                    </span>
+
+                    <img
+                        src="images/vale pleated skirt.jpg"
+                        alt="Vale Pleated Skirt"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Vale Pleated Skirt
+                    </h3>
+
+                    <p>
+                        Grey flannel · softly structured
+                    </p>
+
+                    <span class="product-price">
+                        $430
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 2 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <span class="product-tag">
+                        Hand Finished
+                    </span>
+
+                    <img
+                        src="images/cardigan ivory.jpg"
+                        alt="Marlowe Cardigan"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Marlowe Cardigan
+                    </h3>
+
+                    <p>
+                        Ivory merino · pearl buttons
+                    </p>
+
+                    <span class="product-price">
+                        $390
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 3 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <span class="product-tag">
+                        New
+                    </span>
+
+                    <img
+                        src="images/slonae tweed~3.jpg"
+                        alt="Sloane Tweed Jacket"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Sloane Tweed Jacket
+                    </h3>
+
+                    <p>
+                        Racing green · braid trim
+                    </p>
+
+                    <span class="product-price">
+                        $590
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 4 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/isla silk blouse 3 crepe de chine.jpg"
+                        alt="Isla Silk Blouse"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Isla Silk Blouse
+                    </h3>
+
+                    <p>
+                        Ivory crêpe de chine
+                    </p>
+
+                    <span class="product-price">
+                        $310
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 5 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Beaumont trousers~2.jpg"
+                        alt="Beaumont Trousers"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Beaumont Trousers
+                    </h3>
+
+                    <p>
+                        Navy herringbone · high waist
+                    </p>
+
+                    <span class="product-price">
+                        $470
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 6 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <span class="product-tag">
+                        Evening
+                    </span>
+
+                    <img
+                        src="images/Old European Royalcore.jpg"
+                        alt="Victorian Romantic Gown"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Victorian Romantic Gown
+                    </h3>
+
+                    <p>
+                        Old European royalcore
+                    </p>
+
+                    <span class="product-price">
+                        $850
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- 7 -->
+
+            <a
+                href="product2.html"
+                class="product">
+
+                <div class="product-image">
+
+                    <img
+                        src="images/Monochrome.jpg"
+                        alt="Monochrome Suit"
+                        loading="lazy">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>
+                        Monochrome Suit
+                    </h3>
+
+                    <p>
+                        Tailored modest fashion
+                    </p>
+
+                    <span class="product-price">
+                        $600
+                    </span>
+
+                </div>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     EDITORIAL STORY
+===================================================== -->
+
+<section class="story">
+
+    <div class="w">
+
+        <div class="story-grid">
+
+
+            <div class="story-copy">
+
+                <small>
+                    From the House
+                </small>
+
+                <h2>
+                    The elegance
+                    of restraint.
+                </h2>
+
+                <p>
+
+                    There is confidence in knowing what
+                    does not need to be added.
+
+                </p>
+
+                <p>
+
+                    Our women's collection follows that
+                    principle. Natural cloth. Beautiful
+                    proportions. Colours that become more
+                    interesting with time.
+
+                </p>
+
+                <p>
+
+                    Nothing designed merely for a moment.
+                    Everything designed to have a life.
+
+                </p>
+
+                <a
+                    href="heritage.html"
+                    class="btn">
+
+                    Our Heritage
+
+                </a>
+
+            </div>
+
+
+            <div class="story-image">
+
+                <img
+                    src="images/Old European Royalcore.jpg"
+                    alt="Maison Aldridge heritage inspired womenswear">
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUOTE
+===================================================== -->
+
+<section class="quote">
+
+    <div class="quote-mark">
+        “
+    </div>
+
+    <blockquote>
+
+        Fashion fades.
+        Character remains.
+
+    </blockquote>
+
+    <cite>
+        The Aldridge House Notes · 1924
+    </cite>
+
+</section>
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="services">
+
+    <div class="w">
+
+        <div class="services-heading">
+
+            <small>
+                The Maison Experience
+            </small>
+
+            <h2>
+                Beyond the garment.
+            </h2>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <div class="service">
+
+                <span class="service-number">
+                    I
+                </span>
+
+                <h3>
+                    Private Fittings
+                </h3>
+
+                <p>
+
+                    A quiet appointment with time to
+                    consider proportions, fabric and fit.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <span class="service-number">
+                    II
+                </span>
+
+                <h3>
+                    Alterations
+                </h3>
+
+                <p>
+
+                    Because beautiful clothing should
+                    fit the woman who wears it.
+
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <span class="service-number">
+                    III
+                </span>
+
+                <h3>
+                    Repairs
+                </h3>
+
+                <p>
+
+                    We believe good clothing should be
+                    repaired before it is replaced.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRIVATE WARDROBE
+===================================================== -->
+
+<section class="private">
+
+    <div class="w">
+
+        <small>
+            By appointment
+        </small>
+
+        <h2>
+            Build a wardrobe,
+            not a collection of clothes.
+        </h2>
+
+        <p>
+
+            Visit Maison Aldridge for a private
+            wardrobe consultation and discover pieces
+            selected around the way you actually live.
+
+        </p>
+
+        <a
+            href="contact.html"
+            class="btn">
+
+            Book a Private Appointment
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     NEWSLETTER
+===================================================== -->
+
+<section class="newsletter">
+
+    <div class="w">
+
+        <h2>
+            Letters from the Maison
+        </h2>
+
+        <p>
+
+            New collections, craftsmanship, books,
+            travel and other things worth keeping.
+
+        </p>
+
+
+        <form>
+
+            <input
+                type="email"
+                placeholder="Your email address"
+                required>
+
+            <button type="submit">
+                Join the Maison
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="w">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <div class="footer-brand">
+                    Maison Aldridge
+                </div>
+
+                <p>
+
+                    Quiet clothing for men and women,
+                    thoughtfully made since 1924.
+
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    Collections
+                </div>
+
+                <a href="men.html">
+                    Men
+                </a>
+
+                <br>
+
+                <a href="women.html">
+                    Women
+                </a>
+
+                <br>
+
+                <a href="new-arrivals.html">
+                    New Arrivals
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    The House
+                </div>
+
+                <a href="heritage.html">
+                    Heritage
+                </a>
+
+                <br>
+
+                <a href="journal.html">
+                    Journal
+                </a>
+
+                <br>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <div class="footer-heading">
+                    Client Services
+                </div>
+
+                <a href="contact.html">
+                    Private Fittings
+                </a>
+
+                <br>
+
+                <a href="contact.html">
+                    Repairs
+                </a>
+
+                <br>
+
+                <a href="product.html">
+                    Delivery & Returns
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 1924–2026 Maison Aldridge
+            </span>
+
+            <span>
+                Made with restraint · Worn with intention
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>

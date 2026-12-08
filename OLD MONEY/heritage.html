@@ -1,0 +1,943 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Heritage | Maison Aldridge</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=EB+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #141b2a;
+            --navy-soft: #1f2840;
+            --forest: #1b3025;
+            --forest-deep: #14241b;
+            --forest-line: #2c4a38;
+            --parchment: #f2eee3;
+            --ivory: #faf8f1;
+            --brass: #a88b55;
+            --brass-deep: #8f7440;
+            --brass-light: #c4a86f;
+            --rule: #d9d2bf;
+            --rule-dark: #bfb8a5;
+            --muted: #5d616a;
+            --mist: #d8d2c2;
+
+            --serif-display: "Cormorant Garamond", Georgia, serif;
+            --serif-text: "EB Garamond", Georgia, serif;
+            --sans-ui: Jost, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--parchment);
+            color: var(--navy);
+            font-family: var(--serif-text);
+            font-size: 19px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .w {
+            width: min(1120px, calc(100% - 48px));
+            margin: auto;
+        }
+
+        /* TOP BAR */
+
+        .top-nav {
+            background: var(--navy);
+            color: var(--mist);
+            border-bottom: 1px solid var(--brass-deep);
+            font-family: var(--sans-ui);
+            font-size: 12px;
+            letter-spacing: .08em;
+        }
+
+        .top-inner {
+            min-height: 42px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .top-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 26px;
+        }
+
+        .top-nav a:hover {
+            color: var(--brass-light);
+        }
+
+        .search-box input {
+            width: 180px;
+            padding: 6px 10px;
+            border: 1px solid #3a4358;
+            background: var(--navy-soft);
+            color: var(--ivory);
+            font-family: var(--sans-ui);
+            font-size: 12px;
+        }
+
+        .search-box input::placeholder {
+            color: #a5a8b1;
+        }
+
+        /* MAIN NAVIGATION */
+
+        .main-nav {
+            background: var(--ivory);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .nav-inner {
+            min-height: 66px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .nav-inner a {
+            color: var(--forest);
+            font-family: var(--sans-ui);
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: .15em;
+            text-transform: uppercase;
+            padding: 8px 0;
+            border-bottom: 1px solid transparent;
+        }
+
+        .nav-inner a:hover,
+        .nav-inner a.on {
+            border-color: var(--brass);
+        }
+
+        /* BRAND */
+
+        .logo-area {
+            background: var(--ivory);
+            text-align: center;
+            padding: 28px 0 25px;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .badge {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid var(--brass);
+            border-radius: 50%;
+            box-shadow: 0 0 0 4px var(--ivory), 0 0 0 5px var(--brass);
+            color: var(--brass-deep);
+            font-family: var(--serif-display);
+            font-size: 23px;
+            font-style: italic;
+        }
+
+        .logo h1 {
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: 33px;
+            font-weight: 500;
+            letter-spacing: .32em;
+            padding-left: .32em;
+        }
+
+        .logo p {
+            margin-top: 3px;
+            color: var(--muted);
+            font-family: var(--sans-ui);
+            font-size: 10px;
+            letter-spacing: .3em;
+            padding-left: .3em;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            padding: 75px 0 58px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: var(--brass-deep);
+            font-family: var(--sans-ui);
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: .23em;
+            text-transform: uppercase;
+        }
+
+        .intro h2 {
+            max-width: 780px;
+            margin: 18px auto;
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: clamp(42px, 6vw, 68px);
+            font-weight: 500;
+            line-height: 1.04;
+        }
+
+        .intro p {
+            max-width: 600px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 20px;
+        }
+
+        /* FEATURE STORY */
+
+        .feature {
+            padding-bottom: 90px;
+        }
+
+        .feature-layout {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            min-height: 450px;
+            background: var(--forest);
+        }
+
+        .feature-image {
+            min-height: 450px;
+            overflow: hidden;
+            border: 1px solid var(--brass);
+            padding: 8px;
+        }
+
+        .feature-image img {
+            object-position: center;
+        }
+
+        .feature-copy {
+            padding: 55px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: var(--parchment);
+        }
+
+        .feature-copy .eyebrow {
+            color: var(--brass-light);
+        }
+
+        .feature-copy h2 {
+            margin: 20px 0;
+            font-family: var(--serif-display);
+            font-size: clamp(34px, 4vw, 49px);
+            font-style: italic;
+            font-weight: 500;
+            line-height: 1.08;
+        }
+
+        .feature-copy p {
+            color: var(--mist);
+            font-size: 18px;
+        }
+
+        .feature-copy .signature {
+            margin-top: 28px;
+            color: var(--brass-light);
+            font-family: var(--serif-display);
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        /* HOUSE HISTORY */
+
+        .history {
+            padding: 85px 0;
+            background: var(--ivory);
+            border-top: 1px solid var(--rule);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .history-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 40px;
+            margin-bottom: 55px;
+        }
+
+        .history-heading h2 {
+            max-width: 480px;
+            margin-top: 12px;
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: 48px;
+            font-weight: 500;
+            line-height: 1.05;
+        }
+
+        .history-heading p {
+            max-width: 360px;
+            color: var(--muted);
+        }
+
+        .history-list {
+            border-top: 1px solid var(--rule-dark);
+        }
+
+        .history-entry {
+            display: grid;
+            grid-template-columns: 150px 1fr 1.1fr;
+            gap: 30px;
+            align-items: start;
+            padding: 30px 0;
+            border-bottom: 1px solid var(--rule-dark);
+        }
+
+        .history-year {
+            color: var(--brass-deep);
+            font-family: var(--serif-display);
+            font-size: 37px;
+            font-style: italic;
+            line-height: 1;
+        }
+
+        .history-entry h3 {
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: 27px;
+            font-weight: 500;
+        }
+
+        .history-entry p {
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        /* WORKROOM SECTION */
+
+        .workroom {
+            padding: 100px 0;
+        }
+
+        .workroom-layout {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .workroom-copy h2 {
+            margin: 15px 0 22px;
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: 48px;
+            font-weight: 500;
+            line-height: 1.05;
+        }
+
+        .workroom-copy p {
+            margin-bottom: 18px;
+            color: var(--muted);
+        }
+
+        .workroom-image {
+            height: 420px;
+            padding: 8px;
+            border: 1px solid var(--brass);
+            background: var(--ivory);
+        }
+
+        .workroom-image img {
+            object-position: center;
+        }
+
+        /* PRINCIPLES */
+
+        .principles {
+            padding: 75px 0;
+            background: var(--forest-deep);
+            color: var(--parchment);
+        }
+
+        .principles-heading {
+            max-width: 650px;
+            margin-bottom: 48px;
+        }
+
+        .principles-heading .eyebrow {
+            color: var(--brass-light);
+        }
+
+        .principles-heading h2 {
+            margin-top: 15px;
+            font-family: var(--serif-display);
+            font-size: 48px;
+            font-weight: 500;
+        }
+
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+        }
+
+        .principle {
+            padding-top: 20px;
+            border-top: 1px solid var(--brass);
+        }
+
+        .principle h3 {
+            margin-bottom: 12px;
+            color: var(--brass-light);
+            font-family: var(--serif-display);
+            font-size: 29px;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        .principle p {
+            color: var(--mist);
+            font-size: 18px;
+        }
+
+        /* CLOSING */
+
+        .closing {
+            padding: 90px 24px;
+            text-align: center;
+            background: var(--parchment);
+        }
+
+        .closing h2 {
+            max-width: 700px;
+            margin: 15px auto 20px;
+            color: var(--forest);
+            font-family: var(--serif-display);
+            font-size: 48px;
+            font-weight: 500;
+        }
+
+        .closing p {
+            max-width: 570px;
+            margin: auto;
+            color: var(--muted);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 13px 28px;
+            background: var(--forest);
+            border: 1px solid var(--forest);
+            color: var(--parchment);
+            font-family: var(--sans-ui);
+            font-size: 12px;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            transition: .25s ease;
+        }
+
+        .btn:hover {
+            background: var(--brass);
+            border-color: var(--brass);
+            color: var(--navy);
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 60px 0;
+            background: var(--navy);
+            color: var(--mist);
+            border-top: 3px double var(--brass);
+            font-size: 17px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 45px;
+        }
+
+        .footer-logo {
+            margin-bottom: 8px;
+            color: var(--parchment);
+            font-family: var(--serif-display);
+            font-size: 32px;
+            font-style: italic;
+        }
+
+        footer h3 {
+            margin-bottom: 12px;
+            color: var(--brass-light);
+            font-family: var(--sans-ui);
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+        }
+
+        footer a:hover {
+            color: var(--brass-light);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 800px) {
+            .top-inner {
+                padding: 9px 0;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-inner {
+                gap: 12px 20px;
+                padding: 14px 0;
+            }
+
+            .logo h1 {
+                font-size: 25px;
+                letter-spacing: .2em;
+                padding-left: .2em;
+            }
+
+            .feature-layout,
+            .workroom-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-image {
+                min-height: 320px;
+            }
+
+            .feature-copy {
+                padding: 38px 30px;
+            }
+
+            .history-heading {
+                display: block;
+            }
+
+            .history-heading p {
+                margin-top: 20px;
+            }
+
+            .history-entry {
+                grid-template-columns: 100px 1fr;
+                gap: 15px;
+            }
+
+            .history-entry p {
+                grid-column: 2;
+            }
+
+            .workroom-layout {
+                gap: 35px;
+            }
+
+            .principle-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-grid > div:first-child {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .w {
+                width: calc(100% - 32px);
+            }
+
+            .top-links {
+                gap: 12px;
+            }
+
+            .search-box input {
+                width: 100%;
+            }
+
+            .nav-inner {
+                gap: 8px 14px;
+            }
+
+            .nav-inner a {
+                font-size: 10px;
+            }
+
+            .intro {
+                padding: 55px 0 40px;
+            }
+
+            .intro h2 {
+                font-size: 43px;
+            }
+
+            .feature {
+                padding-bottom: 55px;
+            }
+
+            .feature-image {
+                min-height: 250px;
+            }
+
+            .history,
+            .workroom,
+            .principles {
+                padding: 60px 0;
+            }
+
+            .history-heading h2,
+            .workroom-copy h2,
+            .principles-heading h2,
+            .closing h2 {
+                font-size: 39px;
+            }
+
+            .history-entry {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .history-entry p {
+                grid-column: auto;
+            }
+
+            .workroom-image {
+                height: 280px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid > div:first-child {
+                grid-column: auto;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-nav">
+        <div class="w top-inner">
+            <div class="top-links">
+                <a href="contact.html">Book a fitting</a>
+                <a href="contact.html">Repairs</a>
+                <a href="product.html">Delivery and returns</a>
+            </div>
+
+            <div class="search-box">
+                <input type="search" placeholder="Search" aria-label="Search">
+            </div>
+        </div>
+    </div>
+
+    <nav class="main-nav">
+        <div class="w nav-inner">
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="new-arrivals.html">New arrivals</a>
+            <a href="heritage.html" class="on" aria-current="page">Heritage</a>
+            <a href="journal.html">Journal</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="logo-area">
+        <a class="logo" href="index.html">
+            <div class="badge">MA</div>
+            <h1>MAISON ALDRIDGE</h1>
+            <p>TAILORS IN EDINBURGH SINCE 1924</p>
+        </a>
+    </div>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="intro">
+            <div class="w">
+                <p class="eyebrow">A house with a history · Edinburgh</p>
+
+                <h2>Some things are better left unchanged.</h2>
+
+                <p>
+                    Our story is one of careful hands, familiar materials and
+                    garments made with the intention of being worn for years.
+                    It began with a small tailoring room and continues today
+                    with the same respect for the craft.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURE STORY -->
+
+        <section class="feature">
+            <div class="w">
+                <div class="feature-layout">
+
+                    <div class="feature-image">
+                        <img src="images/our heritage 2.jpg"
+                             alt="Historic Maison Aldridge tailoring workshop"
+                             loading="lazy">
+                    </div>
+
+                    <div class="feature-copy">
+                        <p class="eyebrow">The beginning · 1924</p>
+
+                        <h2>A small room. A lasting ambition.</h2>
+
+                        <p>
+                            In the heart of Edinburgh, Edmund Aldridge began
+                            with little more than a cutting table, a few trusted
+                            tools and a belief that a well-made garment should
+                            never need to announce itself.
+                        </p>
+
+                        <p class="signature">The Aldridge family</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY -->
+
+        <section class="history">
+            <div class="w">
+
+                <div class="history-heading">
+                    <div>
+                        <p class="eyebrow">The years behind us</p>
+                        <h2>Each generation left its mark.</h2>
+                    </div>
+
+                    <p>
+                        The workshop changed with the times, but its character
+                        remained. New ideas found their place alongside the
+                        methods that had served the house from the beginning.
+                    </p>
+                </div>
+
+                <div class="history-list">
+
+                    <div class="history-entry">
+                        <div class="history-year">1924</div>
+                        <h3>The first cutting table</h3>
+                        <p>
+                            Edmund Aldridge opens a tailoring room in Edinburgh,
+                            building a reputation among local professionals for
+                            precise cuts and dependable service.
+                        </p>
+                    </div>
+
+                    <div class="history-entry">
+                        <div class="history-year">1958</div>
+                        <h3>A wider wardrobe</h3>
+                        <p>
+                            Margaret Aldridge takes the family business forward,
+                            introducing women's tweed jackets and bringing a new
+                            perspective to the traditional workroom.
+                        </p>
+                    </div>
+
+                    <div class="history-entry">
+                        <div class="history-year">1989</div>
+                        <h3>Beyond the suit</h3>
+                        <p>
+                            Knitwear and everyday pieces become part of the
+                            collection, with natural fibres remaining central
+                            to the house's approach.
+                        </p>
+                    </div>
+
+                    <div class="history-entry">
+                        <div class="history-year">Today</div>
+                        <h3>A continuing tradition</h3>
+                        <p>
+                            The next generation carries the name forward,
+                            balancing the experience of the past with the needs
+                            of a modern wardrobe.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WORKROOM -->
+
+        <section class="workroom">
+            <div class="w workroom-layout">
+
+                <div class="workroom-copy">
+                    <p class="eyebrow">Behind the seams</p>
+
+                    <h2>The work is in the details.</h2>
+
+                    <p>
+                        A garment begins long before it reaches a wardrobe.
+                        Fabric is considered, proportions are studied and
+                        small decisions are made with care.
+                    </p>
+
+                    <p>
+                        We have always believed that the difference lies in
+                        the things that are easy to overlook: the balance of
+                        a shoulder, the fall of a trouser and the feel of a
+                        cloth against the skin.
+                    </p>
+
+                    <p>
+                        These are the details that give a piece its character
+                        and allow it to remain relevant long after a season
+                        has passed.
+                    </p>
+                </div>
+
+                <div class="workroom-image">
+                    <img src="images/heritage-workroom 2.jpg"
+                         alt="Tailoring tools and materials in the workroom"
+                         loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HOUSE PRINCIPLES -->
+
+        <section class="principles">
+            <div class="w">
+
+                <div class="principles-heading">
+                    <p class="eyebrow">What guides the house</p>
+                    <h2>A considered way of making things.</h2>
+                </div>
+
+                <div class="principle-grid">
+
+                    <div class="principle">
+                        <h3>Material matters</h3>
+                        <p>
+                            We favour cloth with substance, texture and
+                            character. The right material should feel as
+                            good as it looks.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Fit comes first</h3>
+                        <p>
+                            Good proportions make a garment feel natural.
+                            Comfort and structure should always work
+                            together.
+                        </p>
+                    </div>
+
+                    <div class="principle">
+                        <h3>Made to remain</h3>
+                        <p>
+                            We value pieces that earn their place in a
+                            wardrobe, becoming familiar companions rather
+                            than passing purchases.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING -->
+
+        <section class="closing">
+            <p class="eyebrow">The story continues</p>
+
+            <h2>Discover the pieces that carry the name.</h2>
+
+            <p>
+                Explore the collections shaped by our history and made
+                for the years ahead.
+            </p>
+
+            <a href="men.html" class="btn">Explore the collection</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="w footer-grid">
+
+            <div>
+                <div class="footer-logo">Maison Aldridge</div>
+                <p>Considered clothing, shaped by a century of craft.</p>
+            </div>
+
+            <div>
+                <h3>Collections</h3>
+                <p>
+                    <a href="men.html">Men</a><br>
+                    <a href="women.html">Women</a><br>
+                    <a href="new-arrivals.html">New arrivals</a>
+                </p>
+            </div>
+
+            <div>
+                <h3>The house</h3>
+                <p>
+                    <a href="heritage.html">Our heritage</a><br>
+                    <a href="journal.html">Journal</a><br>
+                    <a href="contact.html">Contact</a>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

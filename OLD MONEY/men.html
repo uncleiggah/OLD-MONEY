@@ -1,0 +1,1272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Maison Aldridge men's collection. Traditional British tailoring, fine knitwear and timeless wardrobe essentials.">
+
+<title>Men | Maison Aldridge</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --cream: #f2eee4;
+    --paper: #faf8f2;
+    --dark: #17231d;
+    --green: #263b2e;
+    --gold: #a58a59;
+    --gold-light: #c4ad7c;
+    --ink: #292b26;
+    --muted: #77766e;
+    --line: #d9d1c1;
+
+    --heading: 'Cormorant Garamond', Georgia, serif;
+    --body: 'EB Garamond', Georgia, serif;
+    --modern: 'Jost', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    width: min(1280px, 90%);
+    margin: auto;
+}
+
+/* ANNOUNCEMENT BAR */
+
+.top {
+    background: var(--dark);
+    color: #e3ddce;
+    padding: 9px 0;
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.top-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top a {
+    margin-right: 25px;
+    transition: color .3s;
+}
+
+.top a:hover {
+    color: var(--gold-light);
+}
+
+.search {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #687267;
+    padding: 5px;
+    width: 150px;
+    outline: none;
+    color: white;
+    font-family: var(--modern);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    min-height: 57px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+}
+
+nav a {
+    font-family: var(--modern);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--green);
+    padding: 8px 0;
+    border-bottom: 1px solid transparent;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+/* BRAND */
+
+.brand {
+    background: var(--paper);
+    text-align: center;
+    padding: 27px 0 30px;
+}
+
+.crest {
+    width: 43px;
+    height: 43px;
+    border: 1px solid var(--gold);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-family: var(--heading);
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 50%;
+}
+
+.brand h1 {
+    margin-top: 8px;
+    font-family: var(--heading);
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 9px;
+    color: var(--green);
+}
+
+.brand p {
+    font-family: var(--modern);
+    font-size: 8px;
+    letter-spacing: 4px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+/* HERO */
+
+.hero {
+    background: #e9e3d6;
+    padding: 35px 0;
+}
+
+.hero-inner {
+    width: min(1280px, 90%);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.hero-content {
+    padding: 20px 0;
+}
+
+.hero small {
+    display: block;
+    color: var(--gold);
+    font-family: var(--modern);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-family: var(--heading);
+    font-weight: 400;
+    font-size: clamp(58px, 6vw, 83px);
+    line-height: .91;
+    color: var(--green);
+    margin: 22px 0;
+}
+
+.hero h2 em {
+    font-weight: 400;
+}
+
+.hero p {
+    max-width: 410px;
+    color: #66665e;
+    font-size: 19px;
+    line-height: 1.55;
+    margin-bottom: 28px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 27px;
+    background: var(--green);
+    color: var(--cream);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid var(--green);
+    transition: .3s;
+}
+
+.button:hover {
+    background: transparent;
+    color: var(--green);
+}
+
+.hero-image {
+    height: 340px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    background: #d8d0c1;
+}
+
+.hero-image img {
+    object-fit: cover;
+    object-position: center 35%;
+    transition: transform .8s ease;
+}
+
+.hero-image:hover img {
+    transform: scale(1.025);
+}
+
+/* HERITAGE STRIP */
+
+.house-note {
+    background: var(--green);
+    color: var(--cream);
+    padding: 23px 0;
+    text-align: center;
+}
+
+.house-note p {
+    font-family: var(--heading);
+    font-size: 23px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.house-note span {
+    color: var(--gold-light);
+}
+
+/* OCCASIONS */
+
+.occasions {
+    padding: 105px 0 110px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-heading small {
+    font-family: var(--modern);
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: var(--heading);
+    font-size: 55px;
+    font-weight: 400;
+    color: var(--green);
+    line-height: 1.1;
+    margin-top: 9px;
+}
+
+.section-heading p {
+    max-width: 530px;
+    margin: 12px auto 0;
+    color: var(--muted);
+    font-size: 19px;
+}
+
+.occasion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.occasion {
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+    background: #d4cbbc;
+}
+
+.occasion img {
+    transition: transform .8s;
+}
+
+.occasion:hover img {
+    transform: scale(1.07);
+}
+
+.occasion::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(12, 20, 15, .85),
+        rgba(12, 20, 15, .08) 60%,
+        transparent
+    );
+}
+
+.occasion-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 27px;
+    left: 23px;
+    color: white;
+}
+
+.occasion-caption span {
+    display: block;
+    color: var(--gold-light);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.occasion-caption h3 {
+    font-family: var(--heading);
+    font-size: 34px;
+    font-weight: 400;
+}
+
+/* COLLECTION */
+
+.collection {
+    background: var(--paper);
+    padding: 100px 0 110px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding-bottom: 22px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--line);
+}
+
+.collection-heading small {
+    font-family: var(--modern);
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.collection-heading h2 {
+    font-family: var(--heading);
+    font-size: 52px;
+    font-weight: 400;
+    color: var(--green);
+    line-height: 1.1;
+    margin-top: 5px;
+}
+
+.collection-heading p {
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px 22px;
+}
+
+.product {
+    display: block;
+    min-width: 0;
+}
+
+.product-image {
+    height: 390px;
+    overflow: hidden;
+    background: #e5dfd2;
+    position: relative;
+}
+
+.product-image img {
+    transition: transform .7s ease;
+}
+
+.product:hover .product-image img {
+    transform: scale(1.055);
+}
+
+.product h3 {
+    font-family: var(--heading);
+    font-weight: 500;
+    color: var(--green);
+    font-size: 26px;
+    margin-top: 13px;
+    line-height: 1.2;
+}
+
+.product p {
+    font-size: 16px;
+    font-style: italic;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.product-price {
+    display: block;
+    color: var(--gold);
+    font-family: var(--modern);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-top: 7px;
+}
+
+.view-all {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.view-all a {
+    display: inline-block;
+    padding: 13px 35px;
+    border: 1px solid var(--gold);
+    color: var(--green);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.view-all a:hover {
+    background: var(--green);
+    border-color: var(--green);
+    color: white;
+}
+
+/* FEATURE EDITORIAL */
+
+.styling {
+    padding: 110px 0;
+}
+
+.styling-layout {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 85px;
+    align-items: center;
+}
+
+.styling-image {
+    height: 620px;
+    position: relative;
+}
+
+.styling-image::after {
+    content: "";
+    position: absolute;
+    inset: 17px -17px -17px 17px;
+    border: 1px solid var(--gold);
+    z-index: -1;
+}
+
+.styling-copy small {
+    font-family: var(--modern);
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.styling-copy h2 {
+    font-family: var(--heading);
+    font-weight: 400;
+    font-size: 62px;
+    line-height: 1;
+    color: var(--green);
+    margin: 20px 0;
+}
+
+.styling-copy p {
+    color: #64645c;
+    font-size: 19px;
+    margin-bottom: 18px;
+    max-width: 440px;
+}
+
+.styling-copy a {
+    display: inline-block;
+    margin-top: 20px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 7px;
+    color: var(--green);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* JOURNAL */
+
+.journal {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 100px 0;
+}
+
+.journal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    border-bottom: 1px solid #455044;
+    padding-bottom: 25px;
+    margin-bottom: 38px;
+}
+
+.journal-top small {
+    font-family: var(--modern);
+    color: var(--gold-light);
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.journal-top h2 {
+    font-family: var(--heading);
+    font-size: 52px;
+    font-weight: 400;
+}
+
+.journal-top > a {
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 6px;
+}
+
+.journal-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 25px;
+}
+
+.journal-image {
+    height: 310px;
+    overflow: hidden;
+}
+
+.journal-image img {
+    transition: transform .6s;
+}
+
+.journal-card:hover img {
+    transform: scale(1.045);
+}
+
+.journal-card h3 {
+    font-family: var(--heading);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.15;
+    margin-top: 19px;
+}
+
+.journal-card p {
+    color: #b9baaf;
+    font-size: 17px;
+    margin-top: 9px;
+}
+
+.journal-card a {
+    display: inline-block;
+    color: var(--gold-light);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101a14;
+    color: #c8c4b7;
+    padding: 75px 0 25px;
+    border-top: 1px solid var(--gold);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 45px;
+}
+
+.footer-logo {
+    font-family: var(--heading);
+    font-size: 37px;
+    font-style: italic;
+    color: var(--cream);
+}
+
+.footer-description {
+    max-width: 280px;
+    color: #aaa99f;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.footer-heading {
+    color: var(--gold-light);
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+.footer-grid a {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 7px;
+    transition: color .3s;
+}
+
+.footer-grid a:hover {
+    color: var(--gold-light);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #354037;
+    margin-top: 65px;
+    padding-top: 23px;
+    color: #81867c;
+    font-family: var(--modern);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+
+    .hero-inner {
+        gap: 35px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .occasion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-image {
+        height: 450px;
+    }
+
+    .styling-layout {
+        gap: 45px;
+    }
+
+    .styling-image {
+        height: 500px;
+    }
+
+    .journal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+
+    .top-inner {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .top a {
+        margin: 0 7px;
+        font-size: 8px;
+    }
+
+    .nav-inner {
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 25px;
+        white-space: nowrap;
+    }
+
+    .brand h1 {
+        font-size: 25px;
+        letter-spacing: 5px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero-content {
+        padding: 0;
+    }
+
+    .hero h2 {
+        font-size: 56px;
+        margin: 17px 0;
+    }
+
+    .hero p {
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+
+    .hero-image {
+        height: 240px;
+    }
+
+    .occasions,
+    .collection,
+    .styling,
+    .journal {
+        padding: 70px 0;
+    }
+
+    .section-heading h2,
+    .collection-heading h2,
+    .journal-top h2 {
+        font-size: 43px;
+    }
+
+    .occasion-grid {
+        gap: 12px;
+    }
+
+    .occasion {
+        height: 310px;
+    }
+
+    .occasion-caption {
+        left: 13px;
+        bottom: 17px;
+    }
+
+    .occasion-caption h3 {
+        font-size: 25px;
+    }
+
+    .products {
+        gap: 35px 13px;
+    }
+
+    .product-image {
+        height: 270px;
+    }
+
+    .product h3 {
+        font-size: 22px;
+    }
+
+    .product p {
+        font-size: 15px;
+    }
+
+    .collection-heading,
+    .journal-top {
+        display: block;
+    }
+
+    .collection-heading p {
+        margin-top: 10px;
+    }
+
+    .journal-top > a {
+        display: inline-block;
+        margin-top: 15px;
+    }
+
+    .styling-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .styling-image {
+        height: 410px;
+    }
+
+    .styling-copy h2 {
+        font-size: 49px;
+    }
+
+    .journal-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .journal-image {
+        height: 350px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+
+    .copyright {
+        line-height: 2;
+    }
+}
+
+@media(max-width: 380px) {
+
+    .occasion {
+        height: 260px;
+    }
+
+    .product-image {
+        height: 225px;
+    }
+
+    .occasion-caption h3 {
+        font-size: 22px;
+    }
+
+    .hero h2 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        height: 210px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top">
+    <div class="container top-inner">
+        <div>
+            <a href="contact.html">Private Appointments</a>
+            <a href="contact.html">Repairs & Care</a>
+            <a href="product.html">Delivery & Returns</a>
+        </div>
+        <input class="search" type="search" placeholder="Search the collection">
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="container nav-inner">
+        <a href="index.html">Home</a>
+        <a href="men.html" class="active">Men</a>
+        <a href="women.html">Women</a>
+        <a href="new-arrivals.html">New Arrivals</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- BRAND -->
+
+<header class="brand">
+    <a href="index.html">
+        <div class="crest">MA</div>
+        <h1>MAISON ALDRIDGE</h1>
+        <p>TAILORS IN EDINBURGH SINCE 1924</p>
+    </a>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-inner">
+
+        <div class="hero-content">
+            <small>The Men's Collection · Est. 1924</small>
+
+            <h2>
+                The quiet art<br>
+                of <em>dressing well.</em>
+            </h2>
+
+            <p>
+                Considered tailoring, enduring fabrics and
+                the unmistakable character of a well-kept wardrobe.
+            </p>
+
+            <a href="#collection" class="button">
+                Discover the collection
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/MEN.jpg" alt="Maison Aldridge men's collection">
+        </div>
+
+    </div>
+</section>
+
+<!-- HOUSE NOTE -->
+
+<div class="house-note">
+    <div class="container">
+        <p>
+            "Elegance is never a matter of occasion, but of habit."
+            <span>— The Maison Aldridge Journal</span>
+        </p>
+    </div>
+</div>
+
+<!-- OCCASIONS -->
+
+<section class="occasions">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>A wardrobe for every setting</small>
+            <h2>Considered dressing</h2>
+            <p>
+                From the formality of the city to the ease of a
+                country weekend, discover pieces made for a life well lived.
+            </p>
+        </div>
+
+        <div class="occasion-grid">
+
+            <a href="#collection" class="occasion">
+                <img src="images/harlow-blazer.jpg" alt="Classic formal men's tailoring">
+                <div class="occasion-caption">
+                    <span>For the finer occasions</span>
+                    <h3>Formal Dressing</h3>
+                </div>
+            </a>
+
+            <a href="#collection" class="occasion">
+                <img src="images/european casual elegance.jpg" alt="European inspired casual men's clothing">
+                <div class="occasion-caption">
+                    <span>Ease without compromise</span>
+                    <h3>Country Weekend</h3>
+                </div>
+            </a>
+
+            <a href="#collection" class="occasion">
+                <img src="images/Modern Vintage Elegance 2.jpg" alt="Classic business casual fashion">
+                <div class="occasion-caption">
+                    <span>For the working day</span>
+                    <h3>City Dressing</h3>
+                </div>
+            </a>
+
+            <a href="#collection" class="occasion">
+                <img src="images/throne overcoat~2.jpg" alt="Traditional gentleman's evening clothing">
+                <div class="occasion-caption">
+                    <span>When the evening calls</span>
+                    <h3>Evening Attire</h3>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- COLLECTION -->
+
+<section class="collection" id="collection">
+    <div class="container">
+
+        <div class="collection-heading">
+            <div>
+                <small>Selected by the house</small>
+                <h2>The Gentleman's Wardrobe</h2>
+            </div>
+            <p>Pieces to be worn for years</p>
+        </div>
+
+        <div class="products">
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/iggah.png" alt="Harlow navy herringbone blazer">
+                </div>
+                <h3>The Harlow Blazer</h3>
+                <p>Red herringbone wool</p>
+                <span class="product-price">$640</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/cassel trousers~2.jpg" alt="Cassel grey flannel trousers">
+                </div>
+                <h3>Cassel Trousers</h3>
+                <p>Grey pleated flannel</p>
+                <span class="product-price">$520</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/wren cashmere crew~2.jpg" alt="Wren camel cashmere sweater">
+                </div>
+                <h3>Wren Cashmere Crew</h3>
+                <p>Camel Mongolian cashmere</p>
+                <span class="product-price">$320</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/ashby oxford shirt.jpg" alt="Ashby ivory Oxford shirt">
+                </div>
+                <h3>Ashby Oxford Shirt</h3>
+                <p>Ivory cotton poplin</p>
+                <span class="product-price">$470</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/throne overcoat~2.jpg" alt="Thorne racing green tweed overcoat">
+                </div>
+                <h3>Thorne Overcoat</h3>
+                <p>Racing green tweed</p>
+                <span class="product-price">$890</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/pembry silk tie.jpg" alt="Pembry burgundy woven silk tie">
+                </div>
+                <h3>Pembry Silk Tie</h3>
+                <p>Burgundy woven silk</p>
+                <span class="product-price">$700</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/Modern Vintage Elegance 2.jpg" alt="Parisian inspired gentleman's clothing">
+                </div>
+                <h3>The Parisian Edit</h3>
+                <p>Modern vintage elegance</p>
+                <span class="product-price">$435</span>
+            </a>
+
+            <a class="product" href="product.html">
+                <div class="product-image">
+                    <img src="images/european casual elegance.jpg" alt="European casual gentleman's clothing">
+                </div>
+                <h3>The European Edit</h3>
+                <p>Traditional Ivy League style</p>
+                <span class="product-price">$500</span>
+            </a>
+
+        </div>
+
+        <div class="view-all">
+            <a href="new-arrivals.html">View the wider collection</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDITORIAL FEATURE -->
+
+<section class="styling">
+    <div class="container styling-layout">
+
+        <div class="styling-image">
+            <img src="images/Modern Vintage Elegance 2.jpg" alt="Timeless gentleman's vintage styling">
+        </div>
+
+        <div class="styling-copy">
+            <small>On the subject of good taste</small>
+
+            <h2>
+                A wardrobe<br>
+                beyond the<br>
+                seasons.
+            </h2>
+
+            <p>
+                There is a certain confidence in clothing that
+                does not ask for attention. A beautifully cut
+                jacket, well-chosen knitwear and considered
+                proportions can say more than an entire wardrobe
+                of passing trends.
+            </p>
+
+            <p>
+                At Maison Aldridge, we favour pieces that grow
+                into your life rather than disappear with the season.
+            </p>
+
+            <a href="journal.html">Read our approach to dressing</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- JOURNAL -->
+
+<section class="journal">
+    <div class="container">
+
+        <div class="journal-top">
+            <div>
+                <small>From the house archives</small>
+                <h2>The Aldridge Journal</h2>
+            </div>
+            <a href="journal.html">Explore all articles</a>
+        </div>
+
+        <div class="journal-grid">
+
+            <article class="journal-card">
+                <div class="journal-image">
+                    <img src="images/harlow-blazer.jpg" alt="Traditional tailored jacket">
+                </div>
+                <h3>The case for a beautifully cut jacket</h3>
+                <p>
+                    On proportion, construction and why a
+                    proper blazer deserves its place in every
+                    gentleman's wardrobe.
+                </p>
+                <a href="journal.html">Continue reading</a>
+            </article>
+
+            <article class="journal-card">
+                <div class="journal-image">
+                    <img src="images/wren cashmere crew 1.jpg" alt="Fine cashmere knitwear">
+                </div>
+                <h3>A gentleman's guide to knitwear</h3>
+                <p>
+                    Understanding texture, natural fibres
+                    and the pleasure of dressing in layers.
+                </p>
+                <a href="journal.html">Continue reading</a>
+            </article>
+
+            <article class="journal-card">
+                <div class="journal-image">
+                    <img src="images/pembry silk tie.jpg" alt="Traditional silk necktie">
+                </div>
+                <h3>The quiet importance of accessories</h3>
+                <p>
+                    The small details that distinguish
+                    a considered outfit from an ordinary one.
+                </p>
+                <a href="journal.html">Continue reading</a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <div class="footer-logo">Maison Aldridge</div>
+                <p class="footer-description">
+                    A house devoted to considered clothing,
+                    traditional craftsmanship and the enduring
+                    pleasure of dressing well.
+                </p>
+            </div>
+
+            <div>
+                <div class="footer-heading">The Collections</div>
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="new-arrivals.html">New Arrivals</a>
+            </div>
+
+            <div>
+                <div class="footer-heading">The House</div>
+                <a href="heritage.html">Our Heritage</a>
+                <a href="journal.html">The Journal</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <div class="footer-heading">Client Services</div>
+                <a href="contact.html">Private Appointments</a>
+                <a href="contact.html">Repairs & Care</a>
+                <a href="product.html">Delivery & Returns</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 1924–2026 MAISON ALDRIDGE · EDINBURGH · ALL RIGHTS RESERVED
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

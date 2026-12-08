@@ -1,0 +1,2500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Maison Aldridge — Quiet clothing, considered craftsmanship and timeless tailoring since 1924.">
+
+    <title>Maison Aldridge | Since 1924</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --navy: #141b2a;
+            --navy-soft: #1f2840;
+
+            --forest: #1b3025;
+            --forest-deep: #14241b;
+            --forest-line: #2c4a38;
+
+            --parchment: #f2eee3;
+            --ivory: #faf8f1;
+
+            --brass: #a88b55;
+            --brass-deep: #8f7440;
+            --brass-light: #c4a86f;
+
+            --rule: #d9d2bf;
+            --rule-dark: #bfb8a5;
+
+            --muted: #5d616a;
+            --mist: #d8d2c2;
+
+            --serif-display: "Cormorant Garamond", Georgia, serif;
+            --serif-text: "EB Garamond", Georgia, serif;
+            --sans-ui: Jost, "Helvetica Neue", Arial, sans-serif;
+        }
+
+
+        /* ==============================
+           RESET
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--serif-text);
+            font-size: 19px;
+            line-height: 1.7;
+            background: var(--parchment);
+            color: var(--navy);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        ::selection {
+            background: var(--forest);
+            color: var(--parchment);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: var(--serif-display);
+            font-weight: 500;
+            line-height: 1.12;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font: inherit;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        summary:focus-visible {
+            outline: 2px solid var(--brass);
+            outline-offset: 4px;
+        }
+
+        .w {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+
+        /* ==============================
+           HERITAGE ANNOUNCEMENT
+        ============================== */
+
+        .heritage-bar {
+            background: var(--forest-deep);
+            color: var(--mist);
+            text-align: center;
+            padding: 8px 15px;
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+
+            border-bottom: 1px solid var(--brass-deep);
+        }
+
+        .heritage-bar span {
+            color: var(--brass-light);
+        }
+
+
+        /* ==============================
+           TOP NAVIGATION
+        ============================== */
+
+        .top-nav {
+            width: 100%;
+            background: var(--navy);
+            color: var(--mist);
+            border-bottom: 1px solid var(--brass-deep);
+        }
+
+        .top-nav table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .top-nav td {
+            padding: 10px 16px;
+
+            font-family: var(--sans-ui);
+            font-size: 11px;
+            letter-spacing: 0.08em;
+        }
+
+        .top-nav td.search {
+            text-align: right;
+        }
+
+        .top-nav a {
+            margin-right: 25px;
+            transition: color 0.25s ease;
+        }
+
+        .top-nav a:hover {
+            color: var(--brass-light);
+        }
+
+        .top-nav input {
+            width: 180px;
+            padding: 6px 12px;
+
+            background: var(--navy-soft);
+            color: var(--parchment);
+
+            border: 1px solid #3a4358;
+
+            font-family: var(--sans-ui);
+            font-size: 11px;
+            letter-spacing: 0.04em;
+        }
+
+        .top-nav input::placeholder {
+            color: #9aa0ae;
+        }
+
+        .top-nav input:focus {
+            outline: none;
+            border-color: var(--brass);
+        }
+
+
+        /* ==============================
+           MAIN NAVIGATION
+        ============================== */
+
+        .main-nav {
+            width: 100%;
+            background: var(--ivory);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .main-nav table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .main-nav td {
+            text-align: center;
+            padding: 16px 5px;
+            vertical-align: middle;
+        }
+
+        .main-nav a {
+            color: var(--forest);
+
+            font-family: var(--sans-ui);
+            font-size: 11.5px;
+            font-weight: 500;
+
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+
+            padding-bottom: 5px;
+
+            border-bottom: 1px solid transparent;
+
+            transition: all 0.25s ease;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.on {
+            color: var(--brass-deep);
+            border-color: var(--brass);
+        }
+
+
+        /* ==============================
+           SHOP DROPDOWN
+        ============================== */
+
+        .shop-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .shop-dropdown-arrow {
+            display: inline-block;
+            margin-left: 4px;
+            font-size: 9px;
+            transition: transform 0.3s ease;
+        }
+
+        .shop-dropdown:hover .shop-dropdown-arrow,
+        .shop-dropdown:focus-within .shop-dropdown-arrow {
+            transform: rotate(180deg);
+        }
+
+        .shop-dropdown-menu {
+            display: none;
+
+            position: absolute;
+            top: calc(100% + 16px);
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            min-width: 220px;
+
+            padding: 10px 0;
+
+            background: var(--ivory);
+
+            border: 1px solid var(--brass);
+
+            box-shadow: 0 12px 30px rgba(20, 27, 42, 0.18);
+
+            z-index: 50;
+        }
+
+        .shop-dropdown-menu::before {
+            content: "";
+
+            position: absolute;
+
+            top: -6px;
+            left: 50%;
+
+            width: 10px;
+            height: 10px;
+
+            background: var(--ivory);
+
+            border-left: 1px solid var(--brass);
+            border-top: 1px solid var(--brass);
+
+            transform: translateX(-50%) rotate(45deg);
+        }
+
+        .shop-dropdown:hover .shop-dropdown-menu,
+        .shop-dropdown:focus-within .shop-dropdown-menu {
+            display: block;
+        }
+
+        .main-nav .shop-dropdown-menu a {
+            display: block;
+
+            padding: 11px 20px;
+
+            border: 0;
+
+            color: var(--forest);
+
+            font-size: 10.5px;
+
+            letter-spacing: 0.12em;
+
+            white-space: nowrap;
+        }
+
+        .main-nav .shop-dropdown-menu a:hover {
+            background: var(--forest);
+            color: var(--parchment);
+        }
+
+
+        /* ==============================
+           LOGO
+        ============================== */
+
+        .logo-area {
+            width: 100%;
+
+            background: var(--ivory);
+
+            text-align: center;
+
+            padding: 38px 0 30px;
+
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .badge {
+            width: 57px;
+            height: 57px;
+
+            margin: 0 auto 13px;
+
+            border: 1px solid var(--brass);
+            border-radius: 50%;
+
+            box-shadow:
+                0 0 0 4px var(--ivory),
+                0 0 0 5px var(--brass);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: var(--brass-deep);
+
+            font-family: var(--serif-display);
+            font-size: 24px;
+            font-style: italic;
+        }
+
+        .logo h1 {
+            color: var(--forest);
+
+            font-size: 36px;
+            font-weight: 500;
+
+            letter-spacing: 0.33em;
+
+            padding-left: 0.33em;
+        }
+
+        .logo p {
+            margin-top: 5px;
+
+            color: var(--muted);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.34em;
+
+            padding-left: 0.34em;
+        }
+
+        .logo-motto {
+            margin-top: 14px;
+
+            color: var(--brass-deep);
+
+            font-family: var(--serif-display);
+            font-size: 15px;
+            font-style: italic;
+        }
+
+
+        /* ==============================
+           HERO
+        ============================== */
+
+        .hero {
+            width: 100%;
+
+            background:
+                radial-gradient(
+                    ellipse at 25% 40%,
+                    #284836 0%,
+                    var(--forest) 55%,
+                    var(--forest-deep) 100%
+                );
+
+            color: var(--parchment);
+
+            padding: 75px 0;
+
+            min-height: 500px;
+        }
+
+        .hero-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .hero-table td {
+            width: 50%;
+            vertical-align: middle;
+        }
+
+        .image-box {
+            width: 92%;
+            height: 360px;
+
+            position: relative;
+            overflow: hidden;
+
+            border: 1px solid var(--brass);
+        }
+
+        .image-box::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            box-shadow:
+                inset 0 0 0 9px var(--forest),
+                inset 0 0 0 10px var(--brass);
+
+            pointer-events: none;
+        }
+
+
+        /* ==============================
+           CAROUSEL
+        ============================== */
+
+        .hero-slider {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-slide {
+            position: absolute;
+
+            inset: 0;
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            opacity: 0;
+
+            transform: scale(1.03);
+
+            transition:
+                opacity 1.2s ease,
+                transform 5s ease;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .slider-btn {
+            position: absolute;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            z-index: 5;
+
+            width: 43px;
+            height: 48px;
+
+            background: rgba(20, 27, 42, 0.72);
+
+            color: var(--parchment);
+
+            border: 1px solid var(--brass);
+
+            font-size: 21px;
+
+            cursor: pointer;
+
+            transition: all 0.3s ease;
+        }
+
+        .slider-btn:hover {
+            background: var(--brass);
+            color: var(--navy);
+        }
+
+        .slider-btn.prev {
+            left: 18px;
+        }
+
+        .slider-btn.next {
+            right: 18px;
+        }
+
+        .slider-dots {
+            position: absolute;
+
+            bottom: 20px;
+            left: 50%;
+
+            transform: translateX(-50%);
+
+            z-index: 10;
+
+            display: flex;
+            gap: 8px;
+        }
+
+        .slider-dot {
+            width: 7px;
+            height: 7px;
+
+            border-radius: 50%;
+
+            border: 1px solid var(--parchment);
+
+            background: transparent;
+
+            cursor: pointer;
+        }
+
+        .slider-dot.active {
+            background: var(--brass-light);
+            border-color: var(--brass-light);
+        }
+
+
+        /* ==============================
+           HERO TEXT
+        ============================== */
+
+        .content {
+            padding-left: 55px;
+        }
+
+        .eyebrow {
+            margin-bottom: 15px;
+
+            color: var(--brass-light);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.27em;
+            text-transform: uppercase;
+        }
+
+        .content h2 {
+            max-width: 560px;
+
+            margin-bottom: 23px;
+
+            color: var(--ivory);
+
+            font-size: clamp(2.7rem, 5vw, 4.3rem);
+
+            font-style: italic;
+        }
+
+        .content p {
+            max-width: 48ch;
+
+            margin-bottom: 30px;
+
+            color: var(--mist);
+        }
+
+        .content .established {
+            margin-bottom: 15px;
+
+            color: var(--brass-light);
+
+            font-family: var(--serif-display);
+            font-size: 18px;
+            font-style: italic;
+        }
+
+
+        /* ==============================
+           BUTTONS
+        ============================== */
+
+        .btn {
+            display: inline-block;
+
+            padding: 13px 30px;
+
+            margin: 0 10px 10px 0;
+
+            border: 1px solid var(--brass);
+
+            background: var(--brass);
+
+            color: var(--navy);
+
+            font-family: var(--sans-ui);
+            font-size: 11px;
+            font-weight: 500;
+
+            letter-spacing: 0.17em;
+
+            text-transform: uppercase;
+
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: var(--brass-light);
+            border-color: var(--brass-light);
+        }
+
+        .btn.outline {
+            background: transparent;
+            color: var(--parchment);
+        }
+
+        .btn.outline:hover {
+            background: var(--brass);
+            color: var(--navy);
+        }
+
+
+        /* ==============================
+           GOLD DOUBLE RULE
+        ============================== */
+
+        .bottom {
+            height: 14px;
+
+            background: var(--forest-deep);
+
+            border-top: 1px solid var(--brass);
+
+            box-shadow:
+                inset 0 3px 0 var(--forest-deep),
+                inset 0 4px 0 var(--forest-line);
+        }
+
+
+        /* ==============================
+           VALUES
+        ============================== */
+
+        .vals {
+            background: var(--ivory);
+
+            border-top: 1px solid var(--rule);
+            border-bottom: 1px solid var(--rule);
+
+            padding: 55px 0;
+        }
+
+        .vals .w {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 45px;
+        }
+
+        .value {
+            text-align: center;
+
+            padding: 0 20px;
+        }
+
+        .value-number {
+            display: block;
+
+            margin-bottom: 12px;
+
+            color: var(--brass-deep);
+
+            font-family: var(--serif-display);
+            font-size: 17px;
+            font-style: italic;
+        }
+
+        .vals h3 {
+            margin-bottom: 9px;
+
+            color: var(--forest);
+
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        .vals p {
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+
+        /* ==============================
+           GENERAL SECTIONS
+        ============================== */
+
+        section.block {
+            padding: 82px 0;
+        }
+
+        section.block h2.title {
+            margin-bottom: 40px;
+            padding-bottom: 15px;
+
+            color: var(--forest);
+
+            font-size: 39px;
+
+            border-bottom: 1px solid var(--rule-dark);
+        }
+
+        .section-intro {
+            max-width: 650px;
+
+            margin: -20px 0 40px;
+
+            color: var(--muted);
+
+            font-style: italic;
+        }
+
+
+        /* ==============================
+           PRODUCT CARDS
+        ============================== */
+
+        .grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 32px;
+        }
+
+        .card {
+            display: block;
+        }
+
+        .card .sw {
+            position: relative;
+            overflow: hidden;
+
+            aspect-ratio: 4 / 5;
+
+            margin-bottom: 16px;
+
+            border: 1px solid var(--rule);
+        }
+
+        .card .sw img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+
+            transition:
+                transform 0.6s ease,
+                filter 0.6s ease;
+        }
+
+        .card:hover .sw img {
+            transform: scale(1.035);
+            filter: sepia(8%);
+        }
+
+        .card .sw::after {
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            box-shadow:
+                inset 0 0 0 6px var(--parchment),
+                inset 0 0 0 7px rgba(20, 27, 42, 0.25);
+
+            pointer-events: none;
+        }
+
+        .card h3 {
+            color: var(--forest);
+
+            font-size: 25px;
+
+            transition: color 0.25s ease;
+        }
+
+        .card:hover h3 {
+            color: var(--brass-deep);
+        }
+
+        .card span {
+            display: block;
+
+            margin-top: 2px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+            font-style: italic;
+        }
+
+
+        /* ==============================
+           HERITAGE STORY
+        ============================== */
+
+        .heritage {
+            background: var(--forest);
+
+            color: var(--parchment);
+
+            padding: 90px 0;
+
+            border-top: 1px solid var(--brass);
+            border-bottom: 1px solid var(--brass);
+        }
+
+        .heritage-grid {
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 80px;
+
+            align-items: center;
+        }
+
+        .heritage-image {
+            height: 460px;
+
+            border: 1px solid var(--brass);
+
+            background:
+                linear-gradient(
+                    rgba(20, 36, 27, 0.15),
+                    rgba(20, 36, 27, 0.15)
+                ),
+                url("images/heritage.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .heritage-copy small {
+            color: var(--brass-light);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.25em;
+
+            text-transform: uppercase;
+        }
+
+        .heritage-copy h2 {
+            margin: 16px 0 23px;
+
+            color: var(--ivory);
+
+            font-size: 48px;
+
+            font-style: italic;
+        }
+
+        .heritage-copy p {
+            margin-bottom: 20px;
+
+            color: var(--mist);
+        }
+
+        .heritage-signature {
+            margin-top: 30px;
+
+            color: var(--brass-light);
+
+            font-family: var(--serif-display);
+            font-size: 27px;
+            font-style: italic;
+        }
+
+
+        /* ==============================
+           FEATURED COLLECTION
+        ============================== */
+
+        .collection {
+            padding: 85px 0;
+        }
+
+        .collection-box {
+            display: grid;
+
+            grid-template-columns: 1.1fr 0.9fr;
+
+            min-height: 480px;
+
+            background: var(--ivory);
+
+            border: 1px solid var(--rule);
+        }
+
+        .collection-image {
+            min-height: 480px;
+
+            background:
+                linear-gradient(
+                    rgba(20, 27, 42, 0.12),
+                    rgba(20, 27, 42, 0.12)
+                ),
+                url("images/collection.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .collection-copy {
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            padding: 55px;
+        }
+
+        .collection-copy small {
+            color: var(--brass-deep);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.25em;
+
+            text-transform: uppercase;
+        }
+
+        .collection-copy h2 {
+            margin: 15px 0 20px;
+
+            color: var(--forest);
+
+            font-size: 44px;
+
+            font-style: italic;
+        }
+
+        .collection-copy p {
+            margin-bottom: 25px;
+
+            color: var(--muted);
+        }
+
+
+        /* ==============================
+           CRAFTSMANSHIP
+        ============================== */
+
+        .craft {
+            background: #e9e4d7;
+
+            padding: 85px 0;
+
+            border-top: 1px solid var(--rule);
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .craft-heading {
+            text-align: center;
+
+            max-width: 700px;
+
+            margin: 0 auto 50px;
+        }
+
+        .craft-heading small {
+            color: var(--brass-deep);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.25em;
+
+            text-transform: uppercase;
+        }
+
+        .craft-heading h2 {
+            margin: 14px 0;
+
+            color: var(--forest);
+
+            font-size: 43px;
+
+            font-style: italic;
+        }
+
+        .craft-heading p {
+            color: var(--muted);
+        }
+
+        .craft-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 30px;
+        }
+
+        .craft-card {
+            padding: 35px 28px;
+
+            background: var(--ivory);
+
+            border: 1px solid var(--rule);
+
+            text-align: center;
+        }
+
+        .craft-number {
+            display: block;
+
+            margin-bottom: 15px;
+
+            color: var(--brass-deep);
+
+            font-family: var(--serif-display);
+            font-size: 25px;
+            font-style: italic;
+        }
+
+        .craft-card h3 {
+            margin-bottom: 10px;
+
+            color: var(--forest);
+
+            font-size: 27px;
+        }
+
+        .craft-card p {
+            color: var(--muted);
+
+            font-size: 17px;
+        }
+
+
+        /* ==============================
+           PRIVATE APPOINTMENT
+        ============================== */
+
+        .appointment {
+            padding: 90px 0;
+
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    #263d30,
+                    var(--forest-deep)
+                );
+
+            color: var(--parchment);
+
+            text-align: center;
+
+            border-bottom: 1px solid var(--brass);
+        }
+
+        .appointment small {
+            color: var(--brass-light);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.3em;
+
+            text-transform: uppercase;
+        }
+
+        .appointment h2 {
+            max-width: 750px;
+
+            margin: 15px auto 18px;
+
+            color: var(--ivory);
+
+            font-size: 48px;
+
+            font-style: italic;
+        }
+
+        .appointment p {
+            max-width: 620px;
+
+            margin: 0 auto 30px;
+
+            color: var(--mist);
+        }
+
+
+        /* ==============================
+           NEWSLETTER
+        ============================== */
+
+        .newsletter {
+            padding: 75px 0;
+
+            background: var(--ivory);
+
+            text-align: center;
+
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .newsletter h2 {
+            color: var(--forest);
+
+            font-size: 38px;
+
+            font-style: italic;
+        }
+
+        .newsletter p {
+            max-width: 550px;
+
+            margin: 12px auto 25px;
+
+            color: var(--muted);
+        }
+
+        .newsletter form {
+            display: flex;
+
+            max-width: 520px;
+
+            margin: auto;
+        }
+
+        .newsletter input {
+            flex: 1;
+
+            padding: 13px 15px;
+
+            background: var(--parchment);
+
+            border: 1px solid var(--rule-dark);
+
+            border-right: 0;
+
+            color: var(--navy);
+        }
+
+        .newsletter button {
+            padding: 13px 25px;
+
+            background: var(--forest);
+
+            color: var(--parchment);
+
+            border: 1px solid var(--forest);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.15em;
+
+            text-transform: uppercase;
+
+            cursor: pointer;
+        }
+
+        .newsletter button:hover {
+            background: var(--brass);
+            border-color: var(--brass);
+            color: var(--navy);
+        }
+
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        footer {
+            background: var(--navy);
+
+            color: var(--mist);
+
+            padding: 65px 0 35px;
+
+            font-size: 16px;
+
+            border-top: 3px double var(--brass);
+        }
+
+        footer .footer-grid {
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr 1fr;
+
+            gap: 45px;
+
+            padding-bottom: 45px;
+
+            border-bottom: 1px solid #394154;
+        }
+
+        .footer-logo {
+            margin-bottom: 8px;
+
+            color: var(--parchment);
+
+            font-family: var(--serif-display);
+            font-size: 32px;
+            font-style: italic;
+        }
+
+        .footer-heading {
+            margin-bottom: 12px;
+
+            color: var(--brass-light);
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.2em;
+
+            text-transform: uppercase;
+        }
+
+        footer a {
+            display: inline-block;
+
+            margin: 3px 0;
+
+            transition: color 0.25s ease;
+        }
+
+        footer a:hover {
+            color: var(--brass-light);
+        }
+
+        .footer-bottom {
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding-top: 25px;
+
+            color: #8d93a1;
+
+            font-family: var(--sans-ui);
+            font-size: 10px;
+
+            letter-spacing: 0.08em;
+        }
+
+
+        /* ==============================
+           RESPONSIVE
+        ============================== */
+
+        @media (max-width: 900px) {
+
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-table,
+            .hero-table tbody,
+            .hero-table tr,
+            .hero-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .image-box {
+                width: 100%;
+                margin-bottom: 45px;
+            }
+
+            .content {
+                padding-left: 0;
+            }
+
+            .heritage-grid,
+            .collection-box {
+                grid-template-columns: 1fr;
+            }
+
+            .heritage-image,
+            .collection-image {
+                min-height: 380px;
+            }
+
+            .craft-grid {
+                grid-template-columns: 1fr;
+            }
+
+            footer .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            body {
+                font-size: 17px;
+            }
+
+            .top-nav td:first-child {
+                display: none;
+            }
+
+            .top-nav td.search {
+                text-align: center;
+            }
+
+            .top-nav input {
+                width: 100%;
+            }
+
+            .main-nav {
+                overflow-x: auto;
+            }
+
+            .main-nav table {
+                min-width: 850px;
+            }
+
+            .logo h1 {
+                font-size: 27px;
+
+                letter-spacing: 0.22em;
+
+                padding-left: 0.22em;
+            }
+
+            .logo p {
+                font-size: 8px;
+
+                letter-spacing: 0.2em;
+
+                padding-left: 0.2em;
+            }
+
+            .hero {
+                padding: 45px 0;
+            }
+
+            .image-box {
+                height: 300px;
+            }
+
+            .content h2 {
+                font-size: 3rem;
+            }
+
+            .vals .w {
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            section.block {
+                padding: 60px 0;
+            }
+
+            .heritage,
+            .collection,
+            .craft,
+            .appointment {
+                padding: 60px 0;
+            }
+
+            .heritage-copy h2,
+            .collection-copy h2,
+            .appointment h2,
+            .craft-heading h2 {
+                font-size: 38px;
+            }
+
+            .collection-copy {
+                padding: 35px 25px;
+            }
+
+            .newsletter form {
+                display: block;
+            }
+
+            .newsletter input {
+                width: 100%;
+                border-right: 1px solid var(--rule-dark);
+                margin-bottom: 8px;
+            }
+
+            .newsletter button {
+                width: 100%;
+            }
+
+            footer .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==============================
+         HERITAGE BAR
+    ============================== -->
+
+    <div class="heritage-bar">
+        <span>Maison Aldridge</span>
+        &nbsp; — &nbsp;
+        Quiet clothing, considered carefully, since 1924.
+    </div>
+
+
+    <!-- ==============================
+         TOP NAV
+    ============================== -->
+
+    <div class="top-nav">
+
+        <div class="w">
+
+            <table>
+
+                <tr>
+
+                    <td>
+
+                        <a href="contact.html">
+                            Book a fitting
+                        </a>
+
+                        <a href="contact.html">
+                            Repairs
+                        </a>
+
+                        <a href="product.html">
+                            Delivery & returns
+                        </a>
+
+                    </td>
+
+                    <td class="search">
+
+                        <input
+                            type="search"
+                            placeholder="Search the Maison"
+                            aria-label="Search">
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==============================
+         MAIN NAV
+    ============================== -->
+
+    <nav class="main-nav">
+
+        <div class="w">
+
+            <table>
+
+                <tr>
+
+                    <td>
+                        <a href="index.html"
+                           class="on"
+                           aria-current="page">
+                            Home
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="men.html">
+                            Men
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="women.html">
+                            Women
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="new-arrivals.html">
+                            New arrivals
+                        </a>
+                    </td>
+
+                    <td>
+
+                        <div class="shop-dropdown">
+
+                            <a href="#"
+                               class="shop-dropdown-toggle"
+                               aria-haspopup="true">
+
+                                Shop
+                                <span class="shop-dropdown-arrow">
+                                    &#9662;
+                                </span>
+
+                            </a>
+
+                            <div class="shop-dropdown-menu">
+
+                                <a href="men.html">
+                                    Men's Collection
+                                </a>
+
+                                <a href="women.html">
+                                    Women's Collection
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>
+                        <a href="heritage.html">
+                            Heritage
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="journal.html">
+                            Journal
+                        </a>
+                    </td>
+
+                    <td>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==============================
+         LOGO
+    ============================== -->
+
+    <div class="logo-area">
+
+        <a class="logo" href="index.html">
+
+            <div class="badge">
+                MA
+            </div>
+
+            <h1>
+                MAISON ALDRIDGE
+            </h1>
+
+            <p>
+                TAILORS IN EDINBURGH SINCE 1924
+            </p>
+
+            <div class="logo-motto">
+                Est. in an age of better things.
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <!-- ==============================
+         HERO
+    ============================== -->
+
+    <section class="hero">
+
+        <div class="w">
+
+            <table class="hero-table">
+
+                <tr>
+
+                    <td>
+
+                        <div class="image-box hero-slider">
+
+                            <img
+                                src="images/hero-home.png"
+                                alt="Maison Aldridge tailoring"
+                                class="hero-slide active">
+
+                            <img
+                                src="images/hero-home 2.jpg"
+                                alt="Maison Aldridge collection"
+                                class="hero-slide">
+
+                            <img
+                                src="images/hero-home 7.jpg"
+                                alt="Maison Aldridge clothing"
+                                class="hero-slide">
+
+                            <img
+                                src="images/hero-home 4.jpg"
+                                alt="Maison Aldridge tailoring"
+                                class="hero-slide">
+
+                            <img
+                                src="images/hero-home 6.jpg"
+                                alt="Maison Aldridge wardrobe"
+                                class="hero-slide">
+
+
+                            <button
+                                class="slider-btn prev"
+                                type="button"
+                                aria-label="Previous image">
+
+                                &#10094;
+
+                            </button>
+
+
+                            <button
+                                class="slider-btn next"
+                                type="button"
+                                aria-label="Next image">
+
+                                &#10095;
+
+                            </button>
+
+
+                            <div class="slider-dots">
+
+                                <button
+                                    class="slider-dot active"
+                                    aria-label="Go to image 1">
+                                </button>
+
+                                <button
+                                    class="slider-dot"
+                                    aria-label="Go to image 2">
+                                </button>
+
+                                <button
+                                    class="slider-dot"
+                                    aria-label="Go to image 3">
+                                </button>
+
+                                <button
+                                    class="slider-dot"
+                                    aria-label="Go to image 4">
+                                </button>
+
+                                <button
+                                    class="slider-dot"
+                                    aria-label="Go to image 5">
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="content">
+
+                            <div class="eyebrow">
+                                The Autumn Collection · 2026
+                            </div>
+
+                            <div class="established">
+                                Established 1924
+                            </div>
+
+                            <h2>
+                                Quiet clothes for long lives.
+                            </h2>
+
+                            <p>
+                                Wool, cashmere, linen and silk,
+                                cut simply and made to be worn
+                                for thirty years rather than
+                                three seasons.
+                            </p>
+
+                            <a
+                                class="btn"
+                                href="men.html">
+                                Shop men
+                            </a>
+
+                            <a
+                                class="btn outline"
+                                href="women.html">
+                                Shop women
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <div class="bottom"></div>
+
+
+    <!-- ==============================
+         VALUES
+    ============================== -->
+
+    <div class="vals">
+
+        <div class="w">
+
+            <div class="value">
+
+                <span class="value-number">
+                    I
+                </span>
+
+                <h3>
+                    Natural fibres only
+                </h3>
+
+                <p>
+                    Wool, cashmere, linen and silk
+                    from mills chosen for their
+                    quality rather than their fame.
+                </p>
+
+            </div>
+
+
+            <div class="value">
+
+                <span class="value-number">
+                    II
+                </span>
+
+                <h3>
+                    Made to be mended
+                </h3>
+
+                <p>
+                    Free repairs and re-buttoning
+                    for the life of the garment.
+                </p>
+
+            </div>
+
+
+            <div class="value">
+
+                <span class="value-number">
+                    III
+                </span>
+
+                <h3>
+                    Cut for tailoring
+                </h3>
+
+                <p>
+                    Generous seams allow each
+                    piece to be altered as you
+                    change with time.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==============================
+         WARDROBE
+    ============================== -->
+
+    <section class="block">
+
+        <div class="w">
+
+            <h2 class="title">
+                The wardrobe
+            </h2>
+
+            <p class="section-intro">
+                A considered collection of enduring
+                pieces — chosen to live together,
+                season after season.
+            </p>
+
+
+            <div class="grid">
+
+
+                <a class="card" href="product.html">
+
+                    <div class="sw">
+
+                        <img
+                            src="images/harlow-blazer.jpg"
+                            alt="Harlow Blazer"
+                            loading="lazy"
+                            onerror="this.remove()">
+
+                    </div>
+
+                    <h3>
+                        Harlow Blazer
+                    </h3>
+
+                    <span>
+                        Navy herringbone wool · $640
+                    </span>
+
+                </a>
+
+
+                <a class="card" href="product2.html">
+
+                    <div class="sw">
+
+                        <img
+                            src="images/Eleanor Wrap Coat.jpg"
+                            alt="Eleanor Wrap Coat"
+                            loading="lazy"
+                            onerror="this.remove()">
+
+                    </div>
+
+                    <h3>
+                        Eleanor Wrap Coat
+                    </h3>
+
+                    <span>
+                        Camel double-faced wool · $780
+                    </span>
+
+                </a>
+
+
+                <a class="card" href="product.html">
+
+                    <div class="sw">
+
+                        <img
+                            src="images/Wren Cashmere Crew 2.png"
+                            alt="Wren Cashmere Crew"
+                            loading="lazy"
+                            onerror="this.remove()">
+
+                    </div>
+
+                    <h3>
+                        Wren Cashmere Crew
+                    </h3>
+
+                    <span>
+                        Mongolian cashmere · $320
+                    </span>
+
+                </a>
+
+
+                <a class="card" href="product.html">
+
+                    <div class="sw">
+
+                        <img
+                            src="images/Sloane Tweed Jacket.jpg"
+                            alt="Sloane Tweed Jacket"
+                            loading="lazy"
+                            onerror="this.remove()">
+
+                    </div>
+
+                    <h3>
+                        Sloane Tweed Jacket
+                    </h3>
+
+                    <span>
+                        Racing green tweed · $590
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         HERITAGE
+    ============================== -->
+
+    <section class="heritage">
+
+        <div class="w">
+
+            <div class="heritage-grid">
+
+                <div class="heritage-image">
+                    <img src="images/Carolin Desardins – EQ Equestrian Vibes.jpg" height="460px" width="670px" alt="Equestrian Vibes">
+                </div>
+
+
+                <div class="heritage-copy">
+
+                    <small>
+                        The House of Maison Aldridge
+                    </small>
+
+                    <h2>
+                        A wardrobe with a history.
+                    </h2>
+
+                    <p>
+                        Maison Aldridge began in a small
+                        Edinburgh workroom in 1924, where
+                        garments were made slowly, measured
+                        carefully and expected to last.
+                    </p>
+
+                    <p>
+                        A century later, little has changed.
+                        We still believe that good clothing
+                        should become part of your life rather
+                        than disappear with the season.
+                    </p>
+
+                    <p>
+                        Our collections are restrained by
+                        design: familiar colours, honest
+                        materials and silhouettes that improve
+                        with age.
+                    </p>
+
+                    <div class="heritage-signature">
+                        Maison Aldridge
+                    </div>
+
+                    <a
+                        class="btn outline"
+                        href="heritage.html">
+                        Discover our heritage
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         FEATURED COLLECTION
+    ============================== -->
+
+    <section class="collection">
+
+        <div class="w">
+
+            <div class="collection-box">
+
+                <div class="collection-image">
+                    <img src="images/collection.jpg" height="480px" width="670px" alt="The Country House Collection">
+                </div>
+
+
+                <div class="collection-copy">
+
+                    <small>
+                        The Aldridge Edit
+                    </small>
+
+                    <h2>
+                        The Country House Collection
+                    </h2>
+
+                    <p>
+                        Tweed, brushed wool, corduroy and
+                        soft cashmere — inspired by long
+                        afternoons, old libraries and the
+                        quiet countryside.
+                    </p>
+
+                    <div>
+
+                        <a
+                            class="btn"
+                            href="new-arrivals.html">
+                            Explore collection
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         CRAFTSMANSHIP
+    ============================== -->
+
+    <section class="craft">
+
+        <div class="w">
+
+            <div class="craft-heading">
+
+                <small>
+                    The Aldridge Standard
+                </small>
+
+                <h2>
+                    Details that reveal themselves slowly.
+                </h2>
+
+                <p>
+                    We do not design for attention.
+                    We design for appreciation.
+                </p>
+
+            </div>
+
+
+            <div class="craft-grid">
+
+
+                <div class="craft-card">
+
+                    <span class="craft-number">
+                        01
+                    </span>
+
+                    <h3>
+                        The Cloth
+                    </h3>
+
+                    <p>
+                        We favour natural fibres whose
+                        character becomes richer with wear,
+                        washing and time.
+                    </p>
+
+                </div>
+
+
+                <div class="craft-card">
+
+                    <span class="craft-number">
+                        02
+                    </span>
+
+                    <h3>
+                        The Cut
+                    </h3>
+
+                    <p>
+                        Relaxed proportions, thoughtful
+                        construction and enough room
+                        for a tailor to make the garment yours.
+                    </p>
+
+                </div>
+
+
+                <div class="craft-card">
+
+                    <span class="craft-number">
+                        03
+                    </span>
+
+                    <h3>
+                        The Finish
+                    </h3>
+
+                    <p>
+                        Horn buttons, careful stitching,
+                        clean interiors and details that
+                        reward a closer look.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         PRIVATE APPOINTMENT
+    ============================== -->
+
+    <section class="appointment">
+
+        <div class="w">
+
+            <small>
+                By appointment
+            </small>
+
+            <h2>
+                Some things are better chosen slowly.
+            </h2>
+
+            <p>
+                Visit the Maison for a private fitting,
+                wardrobe consultation or alterations.
+                Come for the clothes. Stay for the conversation.
+            </p>
+
+            <a
+                class="btn"
+                href="contact.html">
+                Book a private appointment
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         NEWSLETTER
+    ============================== -->
+
+    <section class="newsletter">
+
+        <div class="w">
+
+            <h2>
+                Letters from the Maison
+            </h2>
+
+            <p>
+                Occasional notes on new collections,
+                craftsmanship, country houses,
+                books, travel and things worth keeping.
+            </p>
+
+            <form>
+
+                <input
+                    type="email"
+                    placeholder="Your email address"
+                    aria-label="Email address"
+                    required>
+
+                <button type="submit">
+                    Join the list
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+
+    <footer>
+
+        <div class="w">
+
+            <div class="footer-grid">
+
+
+                <div>
+
+                    <div class="footer-logo">
+                        Maison Aldridge
+                    </div>
+
+                    <p>
+                        Quiet clothing for men and women,
+                        thoughtfully made since 1924.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <div class="footer-heading">
+                        Shop
+                    </div>
+
+                    <a href="men.html">
+                        Men
+                    </a>
+
+                    <br>
+
+                    <a href="women.html">
+                        Women
+                    </a>
+
+                    <br>
+
+                    <a href="new-arrivals.html">
+                        New arrivals
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    <div class="footer-heading">
+                        The House
+                    </div>
+
+                    <a href="heritage.html">
+                        Heritage
+                    </a>
+
+                    <br>
+
+                    <a href="journal.html">
+                        Journal
+                    </a>
+
+                    <br>
+
+                    <a href="contact.html">
+                        Appointments
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    <div class="footer-heading">
+                        Assistance
+                    </div>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                    <br>
+
+                    <a href="contact.html">
+                        Repairs
+                    </a>
+
+                    <br>
+
+                    <a href="product.html">
+                        Delivery & returns
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <span>
+                    © 1924–2026 Maison Aldridge
+                </span>
+
+                <span>
+                    Made with restraint. Worn with intention.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==============================
+         CAROUSEL JAVASCRIPT
+    ============================== -->
+
+    <script>
+
+        const slider =
+            document.querySelector(".hero-slider");
+
+        const slides =
+            slider.querySelectorAll(".hero-slide");
+
+        const previousButton =
+            slider.querySelector(".prev");
+
+        const nextButton =
+            slider.querySelector(".next");
+
+        const dots =
+            slider.querySelectorAll(".slider-dot");
+
+        let currentSlide = 0;
+
+        let slideInterval;
+
+
+        function showSlide(index) {
+
+            slides[currentSlide]
+                .classList
+                .remove("active");
+
+            dots[currentSlide]
+                .classList
+                .remove("active");
+
+            currentSlide =
+                (index + slides.length) % slides.length;
+
+            slides[currentSlide]
+                .classList
+                .add("active");
+
+            dots[currentSlide]
+                .classList
+                .add("active");
+
+        }
+
+
+        function changeSlide(direction) {
+
+            showSlide(currentSlide + direction);
+
+            clearInterval(slideInterval);
+
+            startAutoSlide();
+
+        }
+
+
+        function startAutoSlide() {
+
+            slideInterval =
+                setInterval(function () {
+
+                    showSlide(currentSlide + 1);
+
+                }, 4500);
+
+        }
+
+
+        previousButton.addEventListener(
+            "click",
+            function () {
+
+                changeSlide(-1);
+
+            }
+        );
+
+
+        nextButton.addEventListener(
+            "click",
+            function () {
+
+                changeSlide(1);
+
+            }
+        );
+
+
+        dots.forEach(function (dot, index) {
+
+            dot.addEventListener(
+                "click",
+                function () {
+
+                    showSlide(index);
+
+                    clearInterval(slideInterval);
+
+                    startAutoSlide();
+
+                }
+            );
+
+        });
+
+
+        startAutoSlide();
+
+    </script>
+
+
+</body>
+</html>
